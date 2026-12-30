@@ -2,15 +2,15 @@
 
 ## 1. The Finite-Access Exact Replay Setting
 
-Consider a single evaluation item $x$ and a fixed catalog of $Q = 20$ prompt configurations (labels) indexed by $[Q] = \{0, 1, \dots, 19\}$. Each label $i \in [Q]$ specifies a complete deterministic inference configuration (checkpoint revision, prompt template, ordered demonstrations, decoding hyperparameters, and numerical engine) inducing a fixed black-box completion law $P_i = P_M(\cdot \mid x, p_i)$ over arbitrary strings $\Sigma^*$.
+Consider a single evaluation item $x$ and a fixed catalog of $Q = 20$ prompt configurations (labels) indexed by $[Q] = \lbrace 0, 1, \dots, 19 \rbrace$. Each label $i \in [Q]$ specifies a complete deterministic inference configuration (checkpoint revision, prompt template, ordered demonstrations, decoding hyperparameters, and numerical engine) inducing a fixed black-box completion law $P_i = P_M(\cdot \mid x, p_i)$ over arbitrary strings $\Sigma^*$.
 
 Interaction splits into two strictly separated phases separated by an irreversible **model-access boundary**:
 
-1. **Acquisition Window (Online, Policy-Blind).** Before any downstream evaluation policy is known, an organizer samples a randomized integer inventory vector $C = (C_0, \dots, C_{Q-1}) \in \{0, 1, \dots, K\}^Q$ from a public acquisition distribution $\mu$ using private randomness $\omega_{\text{acq}}$. For each label $i$, the organizer purchases $C_i$ independent draws $Y_{i,0}, Y_{i,1}, \dots, Y_{i,C_i-1} \stackrel{\text{i.i.d.}}{\sim} P_i$ from the live model without inspecting response contents to alter purchases. The window then closes permanently: no further model calls, logits, token-level couplings, cross-label substitutions, or response synthesis are permitted.
-2. **Offline Evaluation Window (Causal, Adaptive).** A downstream adaptive client $A$ interacts with a private causal reader $R$ for up to $K = 10$ turns. At turn $t \in \{1, \dots, K\}$, given the visible transcript history
+1. **Acquisition Window (Online, Policy-Blind).** Before any downstream evaluation policy is known, an organizer samples a randomized integer inventory vector $C = (C_0, \dots, C_{Q-1}) \in \lbrace 0, 1, \dots, K \rbrace^Q$ from a public acquisition distribution $\mu$ using private randomness $\omega_{\text{acq}}$. For each label $i$, the organizer purchases $C_i$ independent draws $Y_{i,0}, Y_{i,1}, \dots, Y_{i,C_i-1} \overset{\text{i.i.d.}}{\sim} P_i$ from the live model without inspecting response contents to alter purchases. The window then closes permanently: no further model calls, logits, token-level couplings, cross-label substitutions, or response synthesis are permitted.
+2. **Offline Evaluation Window (Causal, Adaptive).** A downstream adaptive client $A$ interacts with a private causal reader $R$ for up to $K = 10$ turns. At turn $t \in \lbrace 1, \dots, K \rbrace$, given the visible transcript history
    $$
-   H_{t-1} = \bigl((I_1, Y_1), \dots, (I_{t-1}, Y_{t-1})\bigr),
-   $$
+ H_{t-1} = \bigl((I_1, Y_1), \dots, (I_{t-1}, Y_{t-1})\bigr),
+ $$
    the client may either **stop** or submit an admissible probability vector $q_t(\cdot \mid H_{t-1}) \in \mathcal{Q}$ over the $Q$ labels.
 
 ![Live vs Replay Architecture](../figures/rendered/fig03_live_vs_replay.svg)
@@ -24,7 +24,7 @@ Interaction splits into two strictly separated phases separated by an irreversib
 For $Q = 20$ labels and per-label concentration ceiling $1/K = 0.1$, the admissible request class is the capped probability simplex:
 
 $$
-\mathcal{Q} = \left\{ q \in \mathbb{R}^{20} \;\middle|\; q_i \ge 0,\; \sum_{i=0}^{19} q_i = 1,\; \max_{0 \le i < 20} q_i \le \frac{1}{10} \right\}.
+\mathcal{Q} = \left\lbrace q \in \mathbb{R}^{20} \middle| q_i \ge 0, \sum_{i=0}^{19} q_i = 1, \max_{0 \le i < 20} q_i \le \frac{1}{10} \right \rbrace.
 $$
 
 In the exact integer implementation (`src/prompt_replay/projection.py`), requests are supplied as nonnegative integer weights $w \in \mathbb{Z}_{\ge 0}^{20}$ with $W = \sum_i w_i > 0$ and $10 \max_i w_i \le W$, representing exact rational probabilities $q_i = w_i / W$.
@@ -41,28 +41,28 @@ Given an adaptive client $A$ (possibly randomized with private client coins $\om
 
 ### Definition 2.3 (Causal Replay Process $T_{\text{replay}}(A)$)
 
-A **prepaid archive and causal reader** $(\mu, R)$ operates with private archive capacities $C \sim \mu$, independent response tapes $\{Y_{i,h}\}_{0 \le h < C_i}$, and fresh private reader randomness $\omega_R$ (all mutually independent of $\omega_A$ and hidden from $A$). At each turn $t$:
+A **prepaid archive and causal reader** $(\mu, R)$ operates with private archive capacities $C \sim \mu$, independent response tapes $\lbrace Y_{i,h} \rbrace_{0 \le h < C_i}$, and fresh private reader randomness $\omega_R$ (all mutually independent of $\omega_A$ and hidden from $A$). At each turn $t$:
 1. $A$ submits $q_t \in \mathcal{Q}$ (or stops) based solely on $(H_{t-1}, \omega_A)$.
 2. Using only $q_t$, the remaining private state, and $\omega_R$ (never peeking at future requests or unread response strings), $R$ selects a label $I_t \in [Q]$ with $u_t(I_t) < C_{I_t}$, where $u_t(i)$ counts prior emissions of label $i$ in this trajectory.
 3. $R$ returns the pair $(I_t, Y_{I_t, u_t(I_t)})$—strictly consuming a previously unused purchased slot of label $I_t$—and increments $u_t(I_t)$.
 
 ### Definition 2.4 (Exact Distributional Transcript Preservation)
 
-The pair $(\mu, R)$ satisfies **exact adaptive replay** if, for every black-box completion family $\{P_i\}_{i=0}^{19}$ and every admissible adaptive client $A$,
+The pair $(\mu, R)$ satisfies **exact adaptive replay** if, for every black-box completion family $\lbrace P_i \rbrace_{i=0}^{19}$ and every admissible adaptive client $A$,
 
 $$
-\operatorname{Law}\!\bigl(T_{\text{replay}}(A)\bigr) \;=\; \operatorname{Law}\!\bigl(T_{\text{live}}(A)\bigr),
+\mathrm{Law}\bigl(T_{\text{replay}}(A)\bigr) = \mathrm{Law}\bigl(T_{\text{live}}(A)\bigr),
 $$
 
 where the probability law on the left is averaged jointly over:
 - the hidden archive capacities $C \sim \mu$,
-- the independent prepaid response tapes $\{Y_{i,h}\}$,
+- the independent prepaid response tapes $\lbrace Y_{i,h} \rbrace$,
 - the fresh private reader coins $\omega_R$, and
 - the client's internal randomness $\omega_A$.
 
 ### Why Exact Replay Differs from Caching, Memoization, and Resampling
 
-| Mechanism | Behavior on Repeated Prompt $i$ | Preserves $\operatorname{Law}(T_{\text{live}}(A))$ Offline? |
+| Mechanism | Behavior on Repeated Prompt $i$ | Preserves $\mathrm{Law}(T_{\text{live}}(A))$ Offline? |
 |---|---|---|
 | Scalar response cache / deterministic memoization | Returns the identical string $Y_{i,0}$ every time | **No.** Collapses within-label variance to zero ($W_i = 0$ visible disagreement). |
 | Dataset replay with replacement | Resamples uniformly from stored replies of label $i$ | **No.** Duplicates physical slots with positive probability; induces positive TV error. |
@@ -75,26 +75,26 @@ where the probability law on the left is averaged jointly over:
 
 ## 3. Four Distinct Optimization Objectives
 
-Let $N_i = C_i \in \{0, 1, \dots, 10\}$ denote the number of completions purchased for label $i$, and let $T = \sum_{i=0}^{19} N_i$ be the realized total inventory. Under equal unit response prices, four distinct optimization problems arise:
+Let $N_i = C_i \in \lbrace 0, 1, \dots, 10 \rbrace$ denote the number of completions purchased for label $i$, and let $T = \sum_{i=0}^{19} N_i$ be the realized total inventory. Under equal unit response prices, four distinct optimization problems arise:
 
 1. **Unconstrained Minimum Expected Stock:**
    $$
-   V^* = \inf_{(\mu, R)\ \text{exact}} \mathbb{E}_{\mu}\!\left[\sum_{i=0}^{19} N_i\right].
-   $$
+ V^* = \inf_{(\mu, R)\ \text{exact}} \mathbb{E}_{\mu}\left[\sum_{i=0}^{19} N_i\right].
+ $$
    *Verified result:* $V^* = \frac{742{,}270{,}019}{25{,}000{,}000} = 29.69080076$.
 2. **Minimum Feasible Hard Budget:**
    $$
-   B_{\min} = \min \left\{ B \in \mathbb{Z}_{\ge 0} \;\middle|\; \exists\, (\mu, R)\ \text{exact with}\ \sum_{i=0}^{19} N_i \le B \ \text{almost surely} \right\}.
-   $$
+ B_{\min} = \min \left\lbrace B \in \mathbb{Z}_{\ge 0} \middle| \exists (\mu, R)\ \text{exact with}\ \sum_{i=0}^{19} N_i \le B \ \text{almost surely} \right \rbrace.
+ $$
    *Verified result:* $B_{\min} = 31$ (any $B \le 30$ is provably infeasible with worst-client TV lower bound $\ge \frac{154{,}314{,}013}{2{,}011{,}225{,}000{,}000}$).
 3. **Hard-Budget Constrained Minimum Mean ($V^*(B)$):**
    $$
-   V^*(B) = \inf \left\{ \mathbb{E}_{\mu}[T] \;\middle|\; (\mu, R)\ \text{exact and}\ T \le B \ \text{a.s.} \right\}.
-   $$
-   *Verified result:* $V^*(31) = 29.731622762$ ($+0.1375\%$ premium); $V^*(35) = V^*$ is the smallest hard cap preserving the exact unconstrained optimum.
+ V^*(B) = \inf \left\lbrace \mathbb{E}_{\mu}[T] \middle| (\mu, R)\ \text{exact and}\ T \le B \ \text{a.s.} \right \rbrace.
+ $$
+   *Verified result:* $V^*(31) = 29.731622762$ (+0.1375% premium); $V^*(35) = V^*$ is the smallest hard cap preserving the exact unconstrained optimum.
 4. **Minimum Dispersion / Convex-Order Optimum:**
-   Among all plans attaining $V^*(B)$, minimize $\mathbb{E}[\phi(T)]$ for every convex function $\phi$ (in particular, $\operatorname{Var}(T)$).
-   *Verified result:* The study Cap-35 plan uniquely attains the sharp minimum variance $\operatorname{Var}(T) = 0.5184605299834224$ across all unrestricted mean optimizers (whose feasible variance interval is $[0.5184605299834224,\, 0.5497203219834224]$).
+   Among all plans attaining $V^*(B)$, minimize $\mathbb{E}[\phi(T)]$ for every convex function $\phi$ (in particular, $\mathrm{Var}(T)$).
+   *Verified result:* The study Cap-35 plan uniquely attains the sharp minimum variance $\mathrm{Var}(T) = 0.5184605299834224$ across all unrestricted mean optimizers (whose feasible variance interval is $[0.5184605299834224, 0.5497203219834224]$).
 
 Note that **realized stock** $T$, **worst-case storage** $B$, **expected response count** $\mathbb{E}[T]$, and **operational GPU/token/monetary serving cost** are separate quantities; minimizing $\mathbb{E}[T]$ does not automatically minimize worst-case $B$ (Cap-31 has lower worst case and lower variance $0.45677$ than Cap-35), nor does it minimize heterogeneous token bills when prompt completion lengths vary widely.
 
@@ -104,7 +104,7 @@ Note that **realized stock** $T$, **worst-case storage** $B$, **expected respons
 
 Every admissible request $q \in \mathcal{Q}$ is a convex combination of indicator vectors of $10$-element subsets of $[20]$, so it suffices to serve uniform draws on arbitrary sequences of $10$-element menus $(S_1, \dots, S_{10}) \in \binom{[20]}{10}^{10}$.
 
-A deterministic causal strategy maps every menu sequence $x = (S_1, \dots, S_{10})$ to an output word $y(x) \in S_1 \times \dots \times S_{10}$ such that whenever two input strings share a prefix $(S_1, \dots, S_t)$, their output words share the prefix $(y_1, \dots, y_t)$. Its required prepaid stock is $\sum_{i=0}^{19} \max_x \#_i(y(x))$. Randomizing over prefix-consistent causal tuples subject to uniform word marginals ($10^{-10}$ per valid word) shows that $V^*$ is mathematically represented by a **finite linear program** (also reducible to the abstract set-cost formulation of Exact Frontier Coupling Eq. 13; see [related_work.md](related_work.md)).
+A deterministic causal strategy maps every menu sequence $x = (S_1, \dots, S_{10})$ to an output word $y(x) \in S_1 \times \dots \times S_{10}$ such that whenever two input strings share a prefix $(S_1, \dots, S_t)$, their output words share the prefix $(y_1, \dots, y_t)$. Its required prepaid stock is $\sum_{i=0}^{19} \max_x \mathrm{count}_i(y(x))$. Randomizing over prefix-consistent causal tuples subject to uniform word marginals ($10^{-10}$ per valid word) shows that $V^*$ is mathematically represented by a **finite linear program** (also reducible to the abstract set-cost formulation of Exact Frontier Coupling Eq. 13; see [related_work.md](related_work.md)).
 
 However, that abstract LP has $n = \binom{20}{10}^{10} \approx 4.63 \times 10^{52}$ deterministic menu strings and $10^{10}$ words per string ($\sim 4.63 \times 10^{62}$ keys), making direct enumeration computationally impossible. The contribution of this repository is proving the exact closed-form value $V^* = 29.69080076$ and constructing an executable causal reader that compresses all $\binom{20}{10}^{10}$ adaptive histories into **157 finite sorted transition tables** (`14,253` rows and `29,925` positive integer edges for Cap-35), verifiable in under 2 seconds on a single CPU core.
 

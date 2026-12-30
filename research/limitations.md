@@ -7,7 +7,7 @@
 2. **Equal-price optimality vs. heterogeneous token lengths.**  
    $V^* = 29.69080076$ minimizes expected **complete responses** under symmetric equal unit prices. When different prompts generate substantially different output lengths (heterogeneous $\mu_{i}$), symmetric allocation need not minimize expected generated tokens against asymmetric price-aware competitors.
 3. **Isolation and non-independence across sessions.**  
-   Exact transcript equality $\operatorname{Law}(T_{\text{replay}}(A)) = \operatorname{Law}(T_{\text{live}}(A))$ holds **marginally per isolated session** after averaging over hidden archive capacities and fresh reader coins. It does **not** hold:
+   Exact transcript equality $\mathrm{Law}(T_{\text{replay}}(A)) = \mathrm{Law}(T_{\text{live}}(A))$ holds **marginally per isolated session** after averaging over hidden archive capacities and fresh reader coins. It does **not** hold:
    - conditional on an exposed or inspected archive;
    - jointly across multiple sessions sharing the same archive ($\mathrm{TV} \ge 0.8264$ on repeated fixed menus);
    - when a client selects a winning prompt using the archive and evaluates that same winner on the same archive;
@@ -28,7 +28,7 @@
 2. **Not a hardened security sandbox.**  
    `prompt_replay.replay.open_session` demonstrates the exact sampling contract inside a trusted operator process. It does not implement process isolation, constant-time execution to prevent timing side channels, rate limiting, or network authentication.
 3. **Narrow margin against strong internal baselines.**  
-   While Ten cuts prepaid responses by $85.15\%$ relative to exhaustive provisioning (`200`) and $19.72\%$ relative to the Cubitt–Ding list reduction (`36.98`), the post-lock `Wildcard` construction narrows the gap to $2.01\%$, and `Independent Reconstruction` ties Ten at $0\%$. In settings where implementation simplicity or stricter hard caps dominate (e.g., `Return` at Cap 32, or `ListArchive` with $O(q)$ online logic and no table compilation), simpler baselines may be preferable operationally.
+   While Ten cuts prepaid responses by 85.15% relative to exhaustive provisioning (`200`) and 19.72% relative to the Cubitt–Ding list reduction (`36.98`), the post-lock `Wildcard` construction narrows the gap to 2.01%, and `Independent Reconstruction` ties Ten at 0%. In settings where implementation simplicity or stricter hard caps dominate (e.g., `Return` at Cap 32, or `ListArchive` with $O(q)$ online logic and no table compilation), simpler baselines may be preferable operationally.
 
 ---
 
@@ -46,11 +46,11 @@
 ## 4. Open Research Questions
 
 1. **Asymptotic scaling and scalable optimal compilers.**  
-   For general $Q = 2K$ and horizon $K$, how does the exact online optimum $V^*(2K, K)$ scale relative to the repeated-menu lower bound and relative to the $O(K)$ Cubitt–Ding list coupling (which approaches $\approx 4.13K$)? At what exact threshold $(Q, K)$ does advance schedule notice first separate from online causal access? (We established separation at $Q = 20, K_{\text{menu}} = 10, T = 20$ turns, leaving intermediate horizons $T \in \{11, \dots, 19\}$ open.)
+   For general $Q = 2K$ and horizon $K$, how does the exact online optimum $V^*(2K, K)$ scale relative to the repeated-menu lower bound and relative to the $O(K)$ Cubitt–Ding list coupling (which approaches $\approx 4.13K$)? At what exact threshold $(Q, K)$ does advance schedule notice first separate from online causal access? (We established separation at $Q = 20, K_{\text{menu}} = 10, T = 20$ turns, leaving intermediate horizons $T \in \lbrace 11, \dots, 19 \rbrace$ open.)
 2. **Heterogeneous-price exact replay.**  
    Given known positive prompt-length weights $\mu_0, \dots, \mu_{Q-1}$, what is the exact minimum expected token cost $\inf_{(\mu, R)} \sum_i \mu_i \mathbb{E}[C_i]$, and can asymmetric randomized acquisition laws be compiled efficiently?
 3. **Controlled-approximation ($\varepsilon$-TV) trade-offs.**  
-   How much further can prepaid inventory shrink if a caller tolerates a certified total-variation distance $\varepsilon \in (0, 0.05)$ between $\operatorname{Law}(T_{\text{replay}}(A))$ and $\operatorname{Law}(T_{\text{live}}(A))$? (For $B = 30$, our converse shows $\varepsilon \ge 7.67 \times 10^{-5}$ is necessary, but the full $\varepsilon$-vs.-budget Pareto frontier remains open.)
+   How much further can prepaid inventory shrink if a caller tolerates a certified total-variation distance $\varepsilon \in (0, 0.05)$ between $\mathrm{Law}(T_{\text{replay}}(A))$ and $\mathrm{Law}(T_{\text{live}}(A))$? (For $B = 30$, our converse shows $\varepsilon \ge 7.67 \times 10^{-5}$ is necessary, but the full $\varepsilon$-vs.-budget Pareto frontier remains open.)
 4. **Multi-client independent replay.**  
    For $m \ge 2$ jointly independent adaptive trajectories served from one bank, what is the exact minimum expected inventory? (For two independent fixed-menu *label words* allowing cross-word slot reuse, the exact minimum is $34.09811934$; the adaptive raw-response multi-client optimum remains open.)
 5. **Adaptive prompt spaces beyond fixed finite catalogs.**  

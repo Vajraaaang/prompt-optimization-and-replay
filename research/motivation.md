@@ -15,7 +15,7 @@ Sadjoli et al. (2025) contrast this with **application-centric** practice, in wh
 
 $$
 P_M^* = F_{\text{opt}}(P_{\text{static}}, M, x_{\text{train}}, x_{\text{valid}}), \qquad
-S_M^* = \frac{1}{n}\sum_{i=1}^{n} J\!\left(y_i^{\text{test}},\, M(P_M^*(x_i^{\text{test}}))\right).
+S_M^* = \frac{1}{n}\sum_{i=1}^{n} J\left(y_i^{\text{test}}, M(P_M^*(x_i^{\text{test}}))\right).
 $$
 
 Evaluating five 2024 production language models (three closed-source multimodal models A–C and two open-weight instruction-tuned models D at 8B and E at 123B) across three public benchmarks (GSM8K, OpenbookQA, five MMLU subjects) and five internal enterprise datasets (Digital Assistant Routing, Copilot Help Docs, Copilot Consultancy, Text-to-SQL, and Enterprise Document Data Extraction), using TextGrad for instruction-only optimization and DSPy MIPRO (light) for instruction-with-exemplar optimization with GPT-4o as the optimizer critic, the authors document several structural phenomena:

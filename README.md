@@ -66,8 +66,8 @@ This title serves as an editorial umbrella connecting prompt-evaluation economic
 ## Main Contributions
 
 1. **Exact Prepaid Inventory Characterization ($Q = 20, K = 10, p_{\max} = 0.1$):** Proves the sharp equal-price lower bound $20 + 7.995253376 + 1.695547384 = \frac{742{,}270{,}019}{25{,}000{,}000} = 29.69080076$ complete responses and certifies an executable causal reader that attains it with strictly unused slots per trajectory ([`research/proofs.md`](research/proofs.md)).
-2. **First-Step Algebraic Obstruction & Joint Second-Step Repair:** Proves that reserving exact $\operatorname{Bin}(9, 0.1)$ credit after Turn 1 forces a negative global probability ($-19{,}360 / 9^9$) under exchangeable unused residuals (generalized via the first-reservation inequality with $b = 693/296{,}875{,}000$), and resolves it via a joint $h = 9$ transition that compresses $\binom{20}{10}^{10}$ adaptive histories into **157** sorted integer transport tables ([`research/algorithm.md`](research/algorithm.md)).
-3. **Complete Hard-Budget & Dispersion Frontier:** Proves hard cap $B \le 30$ infeasible ($\mathrm{TV} \ge 154{,}314{,}013 / 2{,}011{,}225{,}000{,}000$), certifies exact sharp optima for $B \in \{31, \dots, 35\}$ ($B_{\min} = 31$ at 29.7316; $B = 35$ minimum cap preserving $V^*$), and establishes the sharp variance interval `[0.518461, 0.549720]` and sharp tail intervals $\Pr(T > b)$ ([`verification/scripts/verify_hard_cap.py`](verification/scripts/verify_hard_cap.py)).
+2. **First-Step Algebraic Obstruction & Joint Second-Step Repair:** Proves that reserving exact $\mathrm{Bin}(9, 0.1)$ credit after Turn 1 forces a negative global probability ($-19{,}360 / 9^9$) under exchangeable unused residuals (generalized via the first-reservation inequality with $b = 693/296{,}875{,}000$), and resolves it via a joint $h = 9$ transition that compresses $\binom{20}{10}^{10}$ adaptive histories into **157** sorted integer transport tables ([`research/algorithm.md`](research/algorithm.md)).
+3. **Complete Hard-Budget & Dispersion Frontier:** Proves hard cap $B \le 30$ infeasible ($\mathrm{TV} \ge 154{,}314{,}013 / 2{,}011{,}225{,}000{,}000$), certifies exact sharp optima for $B \in \lbrace 31, \dots, 35 \rbrace$ ($B_{\min} = 31$ at 29.7316; $B = 35$ minimum cap preserving $V^*$), and establishes the sharp variance interval `[0.518461, 0.549720]` and sharp tail intervals $\Pr(T > b)$ ([`verification/scripts/verify_hard_cap.py`](verification/scripts/verify_hard_cap.py)).
 4. **Zero-Dependency Reference Package & Rational Audit Suite:** Provides `prompt_replay` (pure Python standard library, SHA-256-locked rational certificates, independent labelled-mass verifier checking up to `299,295,981` labelled source states, and exhaustive small-horizon trajectory checkers).
 5. **Adversarial Baselines & Structural Non-Guarantees:** Implements the published-technique Cubitt–Ding list reduction (`8321/225` ≈ 36.9822) and exact `Switch` dual certificate (32.9200), discloses strong post-lock internal challengers (`Wildcard` 30.2996; `Independent Reconstruction` 29.6908 tie), and quantifies cross-client shared-bank dependence ($\mathrm{TV} \ge 0.8264$, $\ge 4.136$ shared bits) and the 20-turn notice-vs.-online separation.
 
@@ -90,7 +90,7 @@ Sadjoli et al. explicitly noted open challenges left outside their study: they d
 Given input $x \sim \mathcal{D}$, prompt configuration $p \in \mathcal{P}$, and language model $M$, completions are stochastic draws $Y \sim P_M(\cdot \mid x, p)$ with true expected utility
 
 $$
-J(p) = \mathbb{E}_{x \sim \mathcal{D},\, Y \sim P_M(\cdot \mid x, p)}[r(x, Y)], \qquad p^* \in \arg\max_{p \in \mathcal{P}} J(p),
+J(p) = \mathbb{E}_{x \sim \mathcal{D}, Y \sim P_M(\cdot \mid x, p)}[r(x, Y)], \qquad p^* \in \arg\max_{p \in \mathcal{P}} J(p),
 $$
 
 evaluated sequentially under a finite inference budget $\sum_{t=1}^T c(x_t, p_t, Y_t) \le B$.
@@ -109,7 +109,7 @@ Three interacting constraints make naive evaluation expensive and statistically 
 
 ## Exact Adaptive Replay & Formal Contract
 
-Consider one evaluation item and $Q = 20$ fixed prompt labels (for instance, all 20 ordered pairs of 2 demonstrations chosen from 5 exemplars, motivated by demonstration-order sensitivity in Lu et al., 2022). During an initial **acquisition window**, an organizer buys $C_i$ independent draws $Y_{i,0}, \dots, Y_{i,C_i-1} \stackrel{\text{i.i.d.}}{\sim} P_i$ for each label $i \in \{0, \dots, 19\}$ from a secret randomized capacity law $\mu$. The window then closes permanently.
+Consider one evaluation item and $Q = 20$ fixed prompt labels (for instance, all 20 ordered pairs of 2 demonstrations chosen from 5 exemplars, motivated by demonstration-order sensitivity in Lu et al., 2022). During an initial **acquisition window**, an organizer buys $C_i$ independent draws $Y_{i,0}, \dots, Y_{i,C_i-1} \overset{\text{i.i.d.}}{\sim} P_i$ for each label $i \in \lbrace 0, \dots, 19 \rbrace$ from a secret randomized capacity law $\mu$. The window then closes permanently.
 
 <p align="center">
   <img src="figures/rendered/fig03_live_vs_replay.svg" alt="Figure 3: Side-by-side systems diagram comparing direct live model evaluation against prepaid private archive replay across an irreversible model-access boundary." width="100%" />
@@ -121,10 +121,10 @@ $$
 q_t(i \mid H_{t-1}) \ge 0, \qquad \sum_{i=0}^{19} q_t(i \mid H_{t-1}) = 1, \qquad \max_{0 \le i < 20} q_t(i \mid H_{t-1}) \le 0.1.
 $$
 
-A causal reader $R$ returns $(I_t, Y_{I_t, u_t(I_t)})$, strictly consuming a previously unused slot of label $I_t$ without peeking at future requests or unread response strings, such that for every admissible adaptive client $A$ and every black-box completion distribution family $\{P_i\}$,
+A causal reader $R$ returns $(I_t, Y_{I_t, u_t(I_t)})$, strictly consuming a previously unused slot of label $I_t$ without peeking at future requests or unread response strings, such that for every admissible adaptive client $A$ and every black-box completion distribution family $\lbrace P_i \rbrace$,
 
 $$
-\operatorname{Law}\!\bigl(T_{\text{replay}}(A)\bigr) \;=\; \operatorname{Law}\!\bigl(T_{\text{live}}(A)\bigr),
+\mathrm{Law}\bigl(T_{\text{replay}}(A)\bigr) = \mathrm{Law}\bigl(T_{\text{live}}(A)\bigr),
 $$
 
 averaged over the hidden capacities $C \sim \mu$, independent response tapes, fresh reader coins, and client coins.
@@ -147,9 +147,9 @@ The exact causal reader implemented in `src/prompt_replay/` operates in four sta
   <img src="figures/rendered/fig06_mathematical_mechanism.svg" alt="Figure 6: Four-stage mathematical mechanism showing systematic 10-set projection, four-group exchangeability with uniform tie-breaking, monotone integer network flow, and posterior induction." width="100%" />
 </p>
 
-1. **Systematic 10-set projection (`projection.py`):** Maps exact integer weights $w$ ($10 \max w_i \le W$) to a 10-label subset $S$ with exact inclusion probabilities $10 w_i / W$ using one uniform phase $z \in \{0, \dots, W - 1\}$.
+1. **Systematic 10-set projection (`projection.py`):** Maps exact integer weights $w$ ($10 \max w_i \le W$) to a 10-label subset $S$ with exact inclusion probabilities $10 w_i / W$ using one uniform phase $z \in \lbrace 0, \dots, W - 1 \rbrace$.
 2. **Posterior invariant over virtual credits (`allocation.py`):** Maintains virtual remaining credits $z \le C - u$. For $h \le 8$ remaining turns, seen labels $D$ follow multinomial counts of $h$ throws across $|D|$ named bins and $s = 10 - |D|$ blank bins, while the $10 + s$ unused labels follow a uniformly permuted sorted histogram from certificate table $(s, a)$.
-3. **Special $h = 9$ joint second transition:** Because naive $\operatorname{Bin}(9, 0.1)$ reservation after Turn 1 forces probability $-19{,}360/9^9 < 0$ on the empty high-layer event, Turn 1 targets a special joint law `(-1, 0)` (shifting $\approx 0.03694$ mass from $x = 0$ to $x = 1$), and Turn 2 jointly transports the first label and 19 unused labels to restore the ordinary invariant at $h = 8$.
+3. **Special $h = 9$ joint second transition:** Because naive $\mathrm{Bin}(9, 0.1)$ reservation after Turn 1 forces probability $-19{,}360/9^9 < 0$ on the empty high-layer event, Turn 1 targets a special joint law `(-1, 0)` (shifting $\approx 0.03694$ mass from $x = 0$ to $x = 1$), and Turn 2 jointly transports the first label and 19 unused labels to restore the ordinary invariant at $h = 8$.
 4. **Monotone integer flow & uniform tie-breaking (`transport.py`, `replay.py`):** At compile time (~1.86 s once on CPU), exact integer bipartite max-flow computes coordinatewise nonincreasing moves ($y \le x$, credits discarded but never created) across all 157 tables. At query time ($O(Q \log Q)$ per turn), breaking ties uniformly within each label group lifts sorted moves back to exact labelled probabilities.
 
 <p align="center">
@@ -163,7 +163,7 @@ The exact causal reader implemented in `src/prompt_replay/` operates in four sta
 Under equal-price complete responses ($Q = 20, K = 10, p_{\max} = 0.1$), the minimum expected prepaid inventory decomposes cleanly by capacity layer:
 
 $$
-V^* \;=\; \underbrace{20}_{\text{Layer 1 (base)}} \;+\; \underbrace{7.995253376}_{\text{Layer 2 (secant at } R_2 \in \{7,8\}\text{)}} \;+\; \underbrace{1.695547384}_{\text{Layers } 3\dots 10 \text{ (}20\,\mathbb{E}[(B-2)_+]\text{)}} \;=\; \frac{742{,}270{,}019}{25{,}000{,}000} \;=\; 29.69080076.
+V^* = \underbrace{20}_{\text{Layer 1 (base)}} + \underbrace{7.995253376}_{\text{Layer 2 (secant at } R_2 \in \lbrace 7,8 \rbrace\text{)}} + \underbrace{1.695547384}_{\text{Layers } 3\dots 10 \text{ (}20 \mathbb{E}[(B-2)_+]\text{)}} = \frac{742{,}270{,}019}{25{,}000{,}000} = 29.69080076.
 $$
 
 Imposing an almost-sure hard cap $T = \sum_i C_i \le B$ yields a sharp discrete Pareto frontier verified in exact rational arithmetic (`verification/scripts/verify_hard_cap.py`):
@@ -196,14 +196,14 @@ Comparing only against naive exhaustive provisioning (`200`) exaggerates practic
 | Method / Class | Expected Responses | Hard Cap | Ten Saving | Origin & Scope |
 |---|---:|---:|---:|---|
 | Exhaustive `Full` | `200.0000` | 200 | `85.15%` | Naive no-miss cursor bank (10 per label) |
-| Dedicated Rounds | $\ge 110.0000$ | — | $\ge 73.01\%$ | One-turn hitting list (11) repeated disjointly |
+| Dedicated Rounds | $\ge 110.0000$ | — | $\ge 73.01$% | One-turn hitting list (11) repeated disjointly |
 | `RankMax` | `54.9738` | 200 | `45.99%` | Shared rank digits, max occupancy on all 20 labels |
 | `Rank` | `37.4869` | 100 | `20.80%` | 10 base labels + 10 spare labels stocked to max |
 | `Cubitt–Ding List` | `36.9822` (`8321/225`) | 42 | `19.72%` | Reduction of Cubitt et al. (2010) & Ding et al. (2026); $O(Q)$ online |
 | `Promote` (pre-lock) | `33.9998` | — | `12.67%` | Internal randomized subset promotion |
-| Independent Stocks (floor) | $\ge 33.0186$ | — | $\ge 10.08\%$ | Necessary lower bound for mutually independent label counts |
+| Independent Stocks (floor) | $\ge 33.0186$ | — | $\ge 10.08$% | Necessary lower bound for mutually independent label counts |
 | `Switch` (pre-lock) | `32.9200` | 34 | `9.81%` | Exact optimum for i.i.d. proposal budget + irrevocable base switch |
-| Two-Map Shared-History (floor) | $\ge 32.4561$ | — | $\ge 8.52\%$ | Lower bound for couplings preserving round 1–2 joint-map conditionals |
+| Two-Map Shared-History (floor) | $\ge 32.4561$ | — | $\ge 8.52$% | Lower bound for couplings preserving round 1–2 joint-map conditionals |
 | `Hand-Set Posterior` | `31.7960` | — | `6.62%` | Pre-lock adversarial choice on Ten's state space |
 | `Return` (pre-lock) | `31.7500` | **32** | `6.49%` | Two-block proposal reader; beats Cap-35 on hard cap |
 | **`Wildcard` (post-lock)** | **`30.2996`** | 200 | **`2.01%`** | Structurally distinct 45-table deferred-rank reader; **defeats blanket 5% claim** |
@@ -305,7 +305,7 @@ Meaningful negative findings and rejected approaches are documented in full in [
 2. **Naive `Bin(9, 0.1)` Turn-1 reservation (disproved):** Produces algebraic probability $-19{,}360/9^9 < 0$ on the empty high-layer event.
 3. **Root-only spread minimization (failed flow):** Keeping the original Turn-1 target while pairing $R_2 = 7$ with height-9 stocks caused a `NoFlow` cut of $1/34{,}989{,}724{,}224$, forcing simultaneous table redesign.
 4. **Hard cap $B = 30$ (proved infeasible):** Incurs mandatory TV error $\ge 7.67 \times 10^{-5}$.
-5. **Blanket $> 5\%$ efficiency claims (refuted post-lock):** `Wildcard` narrowed the equal-price gap to 2.01% and `Independent Reconstruction` tied at 0%.
+5. **Blanket $> 5$% efficiency claims (refuted post-lock):** `Wildcard` narrowed the equal-price gap to 2.01% and `Independent Reconstruction` tied at 0%.
 6. **Universal heterogeneous token savings (not guaranteed):** Certified bounds only cover prompt-length ratios below 1.3434 against two-map shared-history rivals, turning negative on high-variance small-model pilots.
 7. **Score-only reuse & multi-session independence (ruled out):** Inverse-variance balanced sampling is already exact minimax for unknown-menu scalar means, while two reads of one optimal bank have $\mathrm{TV} \ge 0.8264$ from independent runs.
 

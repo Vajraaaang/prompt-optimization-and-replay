@@ -6,7 +6,7 @@ This document explains the exact adaptive replay algorithm implemented in [`src/
 
 ## Level 1 — Intuitive Explanation
 
-Suppose you want to evaluate adaptive policies over 20 candidate prompt templates for up to 10 turns, after your access to the language model has ended. Each turn, the policy may put at most $10\%$ probability mass on any single prompt.
+Suppose you want to evaluate adaptive policies over 20 candidate prompt templates for up to 10 turns, after your access to the language model has ended. Each turn, the policy may put at most 10% probability mass on any single prompt.
 
 Why does naive provisioning cost **200 responses**? Because if you choose which prompt to serve *without consulting your remaining inventory*, any single prompt could in principle be selected on all 10 turns (with probability $10^{-10}$), so to guarantee zero misses you must buy 10 independent completions for every one of the 20 prompts.
 
@@ -27,10 +27,10 @@ Consider a scaled-down instance with $Q = 4$ prompts, menu size $K = 2$, and hor
 With exact replay (`compile_table(4, 2, 2)`):
 - The reader buys 1 response for every prompt ($R_1 = 4$) and raises **1 or 2** randomly chosen prompts to capacity 2 (specifically: 1 extra copy with probability $1/2$ and 2 extra copies with probability $1/2$, or the balanced inverse-hit law). Wait—check the hitting condition on a repeated 2-menu: two uniform draws repeat with probability $1/2$. Choosing $R_2 = 1$ puts a second copy inside a random 2-subset of 4 with probability $1 - \binom{3}{2}/\binom{4}{2} = 1/2$!
 - Thus **buying exactly 1 prompt with capacity 2 and 3 prompts with capacity 1** ($T = 5$ total instead of 8!) suffices for $K=2, n=2$:
-  - **Turn 1** (menu $\{0, 1\}$): If the special capacity-2 prompt lies in $\{0, 1\}$ (probability $1/2$), emit it with probability $1/2$? Careful! If you emit the capacity-2 prompt whenever it is in $\{0,1\}$, its conditional repeat probability on Turn 2 becomes $1$, matching the $1/2$ overall repeat probability:
-    - With prob $1/2$, the cap-2 prompt is in $\{0,1\}$; emit it on Turn 1 (remaining credit = 1) and on Turn 2 if the same menu $\{0,1\}$ is requested, emit it again (repeat!). If the client switches to $\{0, 2\}$ (keeping label 0), it still has credit 1 and label 2 has credit 1, so draw uniformly from $\{0, 2\}$!
-    - With prob $1/2$, the cap-2 prompt is in $\{2, 3\}$; emit a uniform label from $\{0, 1\}$ on Turn 1 (remaining credit = 0), then on Turn 2 emit the other label from $\{0, 1\}$ (distinct!).
-  - Averaged over the uniform hidden placement of the single capacity-2 prompt, EVERY 2-turn adaptive transcript—whether the client repeats $\{0,1\}$ or adapts to $\{0,2\}$ or $\{1,3\}$ based on Turn 1's output—has exact live probability $1/4$ per branch!
+  - **Turn 1** (menu $\lbrace 0, 1 \rbrace$): If the special capacity-2 prompt lies in $\lbrace 0, 1 \rbrace$ (probability $1/2$), emit it with probability $1/2$? Careful! If you emit the capacity-2 prompt whenever it is in $\lbrace 0,1 \rbrace$, its conditional repeat probability on Turn 2 becomes $1$, matching the $1/2$ overall repeat probability:
+    - With prob $1/2$, the cap-2 prompt is in $\lbrace 0,1 \rbrace$; emit it on Turn 1 (remaining credit = 1) and on Turn 2 if the same menu $\lbrace 0,1 \rbrace$ is requested, emit it again (repeat!). If the client switches to $\lbrace 0, 2 \rbrace$ (keeping label 0), it still has credit 1 and label 2 has credit 1, so draw uniformly from $\lbrace 0, 2 \rbrace$!
+    - With prob $1/2$, the cap-2 prompt is in $\lbrace 2, 3 \rbrace$; emit a uniform label from $\lbrace 0, 1 \rbrace$ on Turn 1 (remaining credit = 0), then on Turn 2 emit the other label from $\lbrace 0, 1 \rbrace$ (distinct!).
+  - Averaged over the uniform hidden placement of the single capacity-2 prompt, EVERY 2-turn adaptive transcript—whether the client repeats $\lbrace 0,1 \rbrace$ or adapts to $\lbrace 0,2 \rbrace$ or $\lbrace 1,3 \rbrace$ based on Turn 1's output—has exact live probability $1/4$ per branch!
 
 For $Q = 20, K = 10$, the exact same principle operates across up to 10 turns and heights $1 \dots 10$, with one subtle complication after Turn 1 that requires a special joint second transition.
 
@@ -44,7 +44,7 @@ For $Q = 20, K = 10$, the exact same principle operates across up to 10 turns an
 
 At every turn, the client supplies nonnegative integer weights $w_0, \dots, w_{19}$ satisfying $W = \sum_i w_i > 0$ and $10 \max_i w_i \le W$. Because any point in the capped simplex $\mathcal{Q}$ is a convex combination of $10$-element subset indicators, the reader first reduces $w$ to a random 10-element menu $S \subset [20]$:
 
-1. Sample one uniform integer phase $z \in \{0, 1, \dots, W - 1\}$.
+1. Sample one uniform integer phase $z \in \lbrace 0, 1, \dots, W - 1 \rbrace$.
 2. Walk through intervals of length $10 w_i$ laid contiguously on $[0, 10W)$ and collect every label $i$ hit by a point of the form $z + rW$ ($r = 0, \dots, 9$).
 3. Since $10 w_i \le W$, each label is hit at most once, exactly 10 distinct labels are hit, and $\Pr(i \in S) = 10 w_i / W$.
 
@@ -52,7 +52,7 @@ Emitting a uniformly random member of $S$ conditional on $S$ therefore yields ma
 
 ### 2.2 State Representation and Posterior Invariant
 
-At any turn with $h \in \{1, \dots, 10\}$ remaining requests, let $D = \{i \in [20] : u_i > 0\}$ be the set of labels already emitted in this trajectory, and let $s = 10 - |D|$ be the number of unused "blank" bins remaining in the 10-bin mental urn ($h \le s$).
+At any turn with $h \in \lbrace 1, \dots, 10 \rbrace$ remaining requests, let $D = \lbrace i \in [20] : u_i > 0 \rbrace$ be the set of labels already emitted in this trajectory, and let $s = 10 - |D|$ be the number of unused "blank" bins remaining in the 10-bin mental urn ($h \le s$).
 
 Except at $h = 9$ (immediately after the first response), the reader maintains the following **ordinary posterior invariant** over its private vector of virtual remaining credits $z \in \mathbb{Z}_{\ge 0}^{20}$:
 
@@ -69,7 +69,7 @@ Given the current 10-set $S$, partition $[20]$ into four disjoint blocks:
 
 Let $m = h - \sum_{i \in P} z_i$.
 
-1. **Size-biased hit on a seen label ($P$):** Draw a uniform integer $u \in \{0, \dots, h - 1\}$. Each label $i \in P$ wins with probability $z_i / h$. Because size-biasing a multinomial bin count is equivalent to designating one uniformly chosen throw out of $h$ fair throws, each $i \in P$ has unconditional winning probability $1/10$ given $(H_{t-1}, S)$, and simply decrementing $z_i \leftarrow z_i - 1$ immediately restores the exact ordinary posterior for $h - 1$ without touching any other coordinate!
+1. **Size-biased hit on a seen label ($P$):** Draw a uniform integer $u \in \lbrace 0, \dots, h - 1 \rbrace$. Each label $i \in P$ wins with probability $z_i / h$. Because size-biasing a multinomial bin count is equivalent to designating one uniformly chosen throw out of $h$ fair throws, each $i \in P$ has unconditional winning probability $1/10$ given $(H_{t-1}, S)$, and simply decrementing $z_i \leftarrow z_i - 1$ immediately restores the exact ordinary posterior for $h - 1$ without touching any other coordinate!
 2. **Fresh-label branch (remaining probability $m / h$):**
    - If $m = 0$, a seen label in $P$ always wins.
    - If $m = 1$ (only one throw remains outside $P$), zero all omitted credits in $G$, set every unused label to credit 1 (always legal since every unused stock is $\ge 1$), and emit a uniformly random fresh label from $F$.
@@ -81,7 +81,7 @@ Let $m = h - \sum_{i \in P} z_i$.
 
 ### 2.4 Why $h = 9$ Requires a Special Joint Transition
 
-If the ordinary invariant were enforced immediately after Turn 1 ($h = s = 9$), the first winning label $i_1$ would carry exact credit $z_{i_1} \sim \operatorname{Bin}(9, 0.1)$. On the event $z_{i_1} = 0$ (probability $0.9^9 = 0.387420489$), continuing on the same menu forces all 9 remaining throws into the other 9 menu labels with tight upper layers ($\ge 3$). Exchangeability of the 19 unused labels then forces every 9-subset to match that multinomial high-count law, which by inclusion-exclusion yields a **negative probability** $-19{,}360 / 9^9 \approx -4.997 \times 10^{-5}$ for having zero high labels among the 19 unused labels!
+If the ordinary invariant were enforced immediately after Turn 1 ($h = s = 9$), the first winning label $i_1$ would carry exact credit $z_{i_1} \sim \mathrm{Bin}(9, 0.1)$. On the event $z_{i_1} = 0$ (probability $0.9^9 = 0.387420489$), continuing on the same menu forces all 9 remaining throws into the other 9 menu labels with tight upper layers ($\ge 3$). Exchangeability of the 19 unused labels then forces every 9-subset to match that multinomial high-count law, which by inclusion-exclusion yields a **negative probability** $-19{,}360 / 9^9 \approx -4.997 \times 10^{-5}$ for having zero high labels among the 19 unused labels!
 
 To resolve this obstruction cleanly:
 - The initial step (`s=10, m=10, g=0`) targets a special joint table indexed by `(-1, 0)` over `(x, unused_19_histogram)` that reduces the mass at $x = 0$ from $0.387420489$ to $\approx 0.350477138$ and shifts the difference to $x = 1$, keeping every probability strictly positive.

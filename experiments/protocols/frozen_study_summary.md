@@ -8,13 +8,13 @@ For each question $i$ in a finite eligible test frame of size $N$, construct $Q 
 
 The primary confirmatory claim requires a **joint conjunction across all six primary panels** (C1, C2, C3, R1, R2, R3):
 
-1. **Expected Sampled Output-Token Reduction ($\phi > 0.05$):** A one-sided $95.4\%$ marginal lower confidence bound strictly above $5\%$ (tested at the strict grid point $0.0501$) on the fixed-family expected sampled output-token saving against the best whole-frame total among the registered comparator envelope $B$ (pointwise minimum of oracle-ordered `Rank`, independent-stock lower bounds with/without zeros, and optimal iid proposal `Switch`) and the symmetric pre-lock challengers (`Return` at $31.75$ and `Hand-Set` at $31.796$). Note that `Return` caps the maximum possible symmetric fixed-family saving at $1 - 29.69080076 / 31.75 = 6.4857\%$.
-2. **Visible Within-Label Textual Diversity Witness ($\bar{W} > 0.10$):** A one-sided $95.4\%$ marginal lower confidence bound strictly above $10\%$ (strict grid point $0.1001$) on the probability $W_i$ that ten independent uniform requests over the 20 prompts produce at least one label with two distinct decoded text strings (where a scalar one-entry cache has $W_i = 0$ identically).
+1. **Expected Sampled Output-Token Reduction ($\phi > 0.05$):** A one-sided 95.4% marginal lower confidence bound strictly above 5% (tested at the strict grid point $0.0501$) on the fixed-family expected sampled output-token saving against the best whole-frame total among the registered comparator envelope $B$ (pointwise minimum of oracle-ordered `Rank`, independent-stock lower bounds with/without zeros, and optimal iid proposal `Switch`) and the symmetric pre-lock challengers (`Return` at $31.75$ and `Hand-Set` at $31.796$). Note that `Return` caps the maximum possible symmetric fixed-family saving at $1 - 29.69080076 / 31.75 = 6.4857$%.
+2. **Visible Within-Label Textual Diversity Witness ($\bar{W} > 0.10$):** A one-sided 95.4% marginal lower confidence bound strictly above 10% (strict grid point $0.1001$) on the probability $W_i$ that ten independent uniform requests over the 20 prompts produce at least one label with two distinct decoded text strings (where a scalar one-entry cache has $W_i = 0$ identically).
 3. **Zero Integrity Violations:** All manifest hashes, common-path seed equivalence checks, permutation checks, isolated padded replay checks, and uncached total-variation diagnostics ($\le 0.18$ at anchor prefixes) must pass without unexplained discrepancy.
 
 Two **ordered secondary questions** are tested sequentially (each at $\alpha = 0.002$) *only* if the entire primary conjunction passes:
 1. Ratio of mean Ten output-token cost to a certified lower bound on the **unrestricted optimal** heterogeneous-price archive cost strictly below $1.05$.
-2. Expected output-token saving strictly above $5\%$ against the per-question oracle $B^+(\mu_i) = \min(B(\mu_i), K_{\text{Return}} \bar{\mu}_i)$ allowed to route each individual question between $B$ and `Return`.
+2. Expected output-token saving strictly above 5% against the per-question oracle $B^+(\mu_i) = \min(B(\mu_i), K_{\text{Return}} \bar{\mu}_i)$ allowed to route each individual question between $B$ and `Return`.
 
 ## 2. Models, Datasets, and Token Ceilings
 

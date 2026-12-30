@@ -13,7 +13,7 @@ $$
 where $P_M(\cdot \mid x, p)$ is a probability distribution over finite token sequences. An evaluation function $r(x, Y) \in \mathbb{R}$ (such as exact-match accuracy, extracted numeric correctness, JSON F1, or a scalar judge score) assigns a reward to each completion. The **true expected utility** of prompt configuration $p$ is
 
 $$
-J(p) = \mathbb{E}_{x \sim \mathcal{D},\, Y \sim P_M(\cdot \mid x, p)} \bigl[r(x, Y)\bigr].
+J(p) = \mathbb{E}_{x \sim \mathcal{D}, Y \sim P_M(\cdot \mid x, p)} \bigl[r(x, Y)\bigr].
 $$
 
 The prompt optimization objective seeks a configuration maximizing expected utility:
@@ -41,14 +41,14 @@ Evaluating prompt configurations under finite budgets requires separating seven 
 | True expected utility | $J(p) = \mathbb{E}_{x, Y}[r(x, Y)]$ | Unobserved population target |
 | Observed stochastic reward | $r_t = r(x_t, Y_t)$ | Single noisy realization mixing input difficulty and decoding randomness |
 | Empirical utility | $\hat{J}_n(p) = \frac{1}{n_p}\sum_{t: p_t=p} r_t$ | Finite-sample estimator on visited trials |
-| Selection uncertainty | $\operatorname{Var}(\hat{J}_n(p))$ | Driven by both between-question variance and within-prompt decoding variance |
+| Selection uncertainty | $\mathrm{Var}(\hat{J}_n(p))$ | Driven by both between-question variance and within-prompt decoding variance |
 | Evaluation cost | $c(x_t, p_t, Y_t)$ | Per-call metered compute, tokens, or API units |
 | Search budget | $B$ | Cumulative resource ceiling over the adaptive search horizon |
 | Held-out performance | $J_{\text{test}}(\hat{p})$ | True generalization of the selected prompt $\hat{p}$ on unseen inputs |
 
 ### Statistical Failure Modes
 
-1. **Estimation noise and variance decomposition.** For a fixed question $x$ and prompt $p$, let $\mu_{x,p} = \mathbb{E}[r(x, Y) \mid x, p]$ and $\sigma^2_{x,p} = \operatorname{Var}(r(x, Y) \mid x, p)$. By the law of total variance, the variance of a single evaluation decomposes into between-item variance $\operatorname{Var}_x(\mu_{x,p})$ plus expected within-prompt decoding variance $\mathbb{E}_x[\sigma^2_{x,p}]$. Single-draw evaluation leaves within-prompt variance unquantified; repeated sampling at temperature $T > 0$ reduces within-prompt error at rate $O(1/\sqrt{m})$ while linearly multiplying decode cost.
+1. **Estimation noise and variance decomposition.** For a fixed question $x$ and prompt $p$, let $\mu_{x,p} = \mathbb{E}[r(x, Y) \mid x, p]$ and $\sigma^2_{x,p} = \mathrm{Var}(r(x, Y) \mid x, p)$. By the law of total variance, the variance of a single evaluation decomposes into between-item variance $\mathrm{Var}_x(\mu_{x,p})$ plus expected within-prompt decoding variance $\mathbb{E}_x[\sigma^2_{x,p}]$. Single-draw evaluation leaves within-prompt variance unquantified; repeated sampling at temperature $T > 0$ reduces within-prompt error at rate $O(1/\sqrt{m})$ while linearly multiplying decode cost.
 2. **Adaptive selection bias and the winner's curse.** When a search policy selects $\hat{p} = \arg\max_{p \in \mathcal{P}} \hat{J}(p)$ from noisy estimates, $\mathbb{E}[\max_p \hat{J}(p)] \ge \max_p J(p)$ by Jensen's inequality. Prompts with higher estimation variance or fewer samples are disproportionately likely to appear optimal by chance, causing optimistic bias on the search set and degradation on held-out inputs.
 3. **Evaluation leakage.** Reusing the same validation or test items to propose prompts, tune selection thresholds, and report final scores invalidates nominal confidence intervals. Separating development pilots, locked confirmation frames, and disjoint replication frames (as in [experiments/README.md](../experiments/README.md)) is necessary to prevent adaptive leakage.
 
@@ -78,7 +78,7 @@ Consider a decoder-only transformer with $L_{\text{layers}}$ layers, hidden dime
 
 1. **Tokenization and Prompt Length ($L_{\text{in}}$).** Each prompt configuration $p$ combines system instructions, few-shot demonstrations, and the query $x$ into $L_{\text{in}}$ input tokens. Adding demonstrations or verbose formatting constraints increases $L_{\text{in}}$ directly.
 2. **Prefill Phase (Compute-Bound).** All $L_{\text{in}}$ prompt tokens are processed in parallel. Linear projections require approximately $2 P L_{\text{in}}$ floating-point operations (FLOPs), while causal self-attention across all layers contributes $O(L_{\text{layers}} L_{\text{in}}^2 d_{\text{model}})$ FLOPs. Because $L_{\text{in}}$ tokens amortize loading the model weights once, prefill achieves high arithmetic intensity and is typically **compute-bound** on modern GPUs.
-3. **Autoregressive Decode Phase (Memory-Bandwidth-Bound).** Generating $L_{\text{out}}$ completion tokens proceeds strictly serially, one token at a time. At step $t \in \{1, \dots, L_{\text{out}}\}$, the model reads all $P$ weights ($P b_w$ bytes) plus the accumulated key-value (KV) cache of all previous $L_{\text{in}} + t - 1$ tokens from high-bandwidth memory (HBM). Per-sequence KV-cache memory at length $L = L_{\text{in}} + L_{\text{out}}$ is:
+3. **Autoregressive Decode Phase (Memory-Bandwidth-Bound).** Generating $L_{\text{out}}$ completion tokens proceeds strictly serially, one token at a time. At step $t \in \lbrace 1, \dots, L_{\text{out}} \rbrace$, the model reads all $P$ weights ($P b_w$ bytes) plus the accumulated key-value (KV) cache of all previous $L_{\text{in}} + t - 1$ tokens from high-bandwidth memory (HBM). Per-sequence KV-cache memory at length $L = L_{\text{in}} + L_{\text{out}}$ is:
 
 $$
 M_{\text{KV}}(L) = 2 \cdot L_{\text{layers}} \cdot n_{kv} \cdot d_h \cdot L \cdot b_{kv} \quad \text{bytes},
@@ -90,7 +90,7 @@ where the factor of $2$ accounts for keys and values and $b_{kv}$ is the cache p
 
 ### Simplified Cost Model and Metering Distinctions
 
-Under a linear token-metering model (characteristic of hosted APIs and per-token accounting), the expected cost of acquiring $C_i$ independent completions for prompt configuration $i \in \{1, \dots, Q\}$ on question $x$ is:
+Under a linear token-metering model (characteristic of hosted APIs and per-token accounting), the expected cost of acquiring $C_i$ independent completions for prompt configuration $i \in \lbrace 1, \dots, Q \rbrace$ on question $x$ is:
 
 $$
 \mathbb{E}\bigl[\text{Cost}(C)\bigr] = \sum_{i=1}^{Q} \mathbb{E}[C_i] \cdot \Bigl(\alpha_{\text{in}} L_{\text{in}, i} + \alpha_{\text{out}} \mu_{x, i}\Bigr) \quad \text{(uncached prefill)},
@@ -99,7 +99,7 @@ $$
 or, with shared prompt prefill across repeated draws of the same label $i$:
 
 $$
-\mathbb{E}\bigl[\text{Cost}_{\text{cached}}(C)\bigr] = \sum_{i=1}^{Q} \Bigl(\mathbb{P}(C_i \ge 1)\, \alpha_{\text{in}} L_{\text{in}, i} + \mathbb{E}[C_i]\, \alpha_{\text{out}} \mu_{x, i}\Bigr),
+\mathbb{E}\bigl[\text{Cost}_{\text{cached}}(C)\bigr] = \sum_{i=1}^{Q} \Bigl(\mathbb{P}(C_i \ge 1) \alpha_{\text{in}} L_{\text{in}, i} + \mathbb{E}[C_i] \alpha_{\text{out}} \mu_{x, i}\Bigr),
 $$
 
 where $\mu_{x, i} = \mathbb{E}[L_{\text{out}} \mid x, p_i]$ is the expected generated completion length (including the sampled stopping token or truncation at the output cap) and $\alpha_{\text{in}}, \alpha_{\text{out}}$ are unit prices for input and output tokens.
