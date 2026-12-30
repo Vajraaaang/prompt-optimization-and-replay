@@ -1,0 +1,566 @@
+{
+  "theorem": {
+    "q": 20,
+    "k": 10,
+    "max_prob": 0.1,
+    "optimal_mean_exact": "742270019/25000000",
+    "optimal_mean": 29.69080076,
+    "layer_1": 20.0,
+    "layer_2": 7.995253376,
+    "layer_3_plus": 1.695547384,
+    "cap_35_rows": 14253,
+    "cap_35_moves": 29925,
+    "cap_35_tables": 157,
+    "cap_36_rows": 15461,
+    "cap_36_moves": 32193,
+    "cap_36_physical_sources": 299295981,
+    "cap_30_tv_lower_bound_exact": "154314013/2011225000000",
+    "cap_30_tv_lower_bound": 7.67263796939676e-05,
+    "cap_30_checked_pairs": 148,
+    "min_variance": 0.5184605299834224,
+    "max_variance": 0.5497203219834224,
+    "first_step_obstruction_exact": "-19360/387420489",
+    "first_step_obstruction": -4.9971543967567496e-05,
+    "shared_bank_tv_two_reads": 0.82643637,
+    "shared_bank_bits_two_reads": 4.1361
+  },
+  "frontier": [
+    {
+      "cap": 31,
+      "mean_exact": "14865811381/500000000",
+      "mean": 29.731622762,
+      "premium_pct": 0.13749040428372739,
+      "variance": 0.45677001612349133,
+      "prob_at_cap": 0.13020956,
+      "checked_pairs": 211,
+      "rows": 15253,
+      "moves": 31848,
+      "pmf": {
+        "29": 0.398586798,
+        "30": 0.471203642,
+        "31": 0.13020956
+      }
+    },
+    {
+      "cap": 32,
+      "mean_exact": "296908580777/10000000000",
+      "mean": 29.6908580777,
+      "premium_pct": 0.0001930486835411306,
+      "variance": 0.5186175849766608,
+      "prob_at_cap": 0.0108905977,
+      "checked_pairs": 302,
+      "rows": 15037,
+      "moves": 31456,
+      "pmf": {
+        "28": 0.00053144,
+        "29": 0.4491792,
+        "30": 0.4200798,
+        "31": 0.1193189623,
+        "32": 0.0108905977
+      }
+    },
+    {
+      "cap": 33,
+      "mean_exact": "296908011857/10000000000",
+      "mean": 29.6908011857,
+      "premium_pct": 1.433777429719952e-06,
+      "variance": 0.5184613303354741,
+      "prob_at_cap": 2.48e-05,
+      "checked_pairs": 422,
+      "rows": 14882,
+      "moves": 31048,
+      "pmf": {
+        "28": 0.00053144,
+        "29": 0.4491792,
+        "30": 0.4200798,
+        "31": 0.1194006543,
+        "32": 0.0107841057,
+        "33": 2.48e-05
+      }
+    },
+    {
+      "cap": 34,
+      "mean_exact": "59381601529/2000000000",
+      "mean": 29.6908007645,
+      "premium_pct": 1.515620961648998e-08,
+      "variance": 0.5184605342662155,
+      "prob_at_cap": 1.82e-07,
+      "checked_pairs": 588,
+      "rows": 14300,
+      "moves": 29958,
+      "pmf": {
+        "28": 0.00053144,
+        "29": 0.4491792,
+        "30": 0.4200798,
+        "31": 0.1194012575,
+        "32": 0.0107835025,
+        "33": 2.4618e-05,
+        "34": 1.82e-07
+      }
+    },
+    {
+      "cap": 35,
+      "mean_exact": "742270019/25000000",
+      "mean": 29.69080076,
+      "premium_pct": 0.0,
+      "variance": 0.5184605299834224,
+      "prob_at_cap": 2e-09,
+      "checked_pairs": 803,
+      "rows": 14253,
+      "moves": 29925,
+      "pmf": {
+        "28": 0.00053144,
+        "29": 0.4491792,
+        "30": 0.4200798,
+        "31": 0.119401264,
+        "32": 0.010783496,
+        "33": 2.4618e-05,
+        "34": 1.8e-07,
+        "35": 2e-09
+      }
+    }
+  ],
+  "tail_intervals": [
+    {
+      "threshold": 27,
+      "min_prob": 0.99946856,
+      "max_prob": 1.0
+    },
+    {
+      "threshold": 28,
+      "min_prob": 0.994721936,
+      "max_prob": 0.99946856
+    },
+    {
+      "threshold": 29,
+      "min_prob": 0.545542736,
+      "max_prob": 0.55028936
+    },
+    {
+      "threshold": 30,
+      "min_prob": 0.125462936,
+      "max_prob": 0.13020956
+    },
+    {
+      "threshold": 31,
+      "min_prob": 0.009974696,
+      "max_prob": 0.01472132
+    },
+    {
+      "threshold": 32,
+      "min_prob": 2.48e-05,
+      "max_prob": 0.0008336
+    },
+    {
+      "threshold": 33,
+      "min_prob": 1.82e-07,
+      "max_prob": 2.48e-05
+    },
+    {
+      "threshold": 34,
+      "min_prob": 2e-09,
+      "max_prob": 1.82e-07
+    },
+    {
+      "threshold": 35,
+      "min_prob": 0.0,
+      "max_prob": 2e-09
+    }
+  ],
+  "baselines": [
+    {
+      "name": "Exhaustive Full",
+      "expected_purchases": 200.0,
+      "exact_fraction": "200",
+      "is_lower_bound": false,
+      "hard_cap": 200,
+      "ten_saving_pct": 85.15459962,
+      "category": "naive",
+      "notes": "10 independent slots per label; no-miss cursor replay."
+    },
+    {
+      "name": "Dedicated Rounds",
+      "expected_purchases": 110.0,
+      "exact_fraction": "110",
+      "is_lower_bound": true,
+      "hard_cap": null,
+      "ten_saving_pct": 73.00836294545455,
+      "category": "naive",
+      "notes": "Optimal one-turn hitting list (11) repeated across 10 disjoint turns."
+    },
+    {
+      "name": "RankMax",
+      "expected_purchases": 54.9737822,
+      "exact_fraction": "274868911/5000000",
+      "is_lower_bound": false,
+      "hard_cap": 200,
+      "ten_saving_pct": 45.9909804786908,
+      "category": "baseline",
+      "notes": "Shared rank digits buying maximum occupancy M on all 20 labels."
+    },
+    {
+      "name": "Rank",
+      "expected_purchases": 37.4868911,
+      "exact_fraction": "374868911/10000000",
+      "is_lower_bound": false,
+      "hard_cap": 100,
+      "ten_saving_pct": 20.796844206693898,
+      "category": "baseline",
+      "notes": "10 base labels + 10 spare labels stocked to M."
+    },
+    {
+      "name": "Cubitt-Ding List",
+      "expected_purchases": 36.98222222222222,
+      "exact_fraction": "8321/225",
+      "is_lower_bound": false,
+      "hard_cap": 42,
+      "ten_saving_pct": 19.71601765412811,
+      "category": "published_reduction",
+      "notes": "Composition of Cubitt et al. (2010) and Ding et al. (2026); O(q) online reader."
+    },
+    {
+      "name": "Promote (pre-lock)",
+      "expected_purchases": 33.99977902,
+      "exact_fraction": null,
+      "is_lower_bound": false,
+      "hard_cap": null,
+      "ten_saving_pct": 12.673547841194175,
+      "category": "internal_prelock",
+      "notes": "Randomized subset promotion of eligible increments."
+    },
+    {
+      "name": "Independent Stocks (floor)",
+      "expected_purchases": 33.01863408122459,
+      "exact_fraction": "1161739907378795375037039/35184372088832000000000",
+      "is_lower_bound": true,
+      "hard_cap": null,
+      "ten_saving_pct": 10.0786522938479,
+      "category": "lower_bound",
+      "notes": "Necessary lower bound for any mutually independent label count law."
+    },
+    {
+      "name": "Switch (pre-lock)",
+      "expected_purchases": 32.92004757183985,
+      "exact_fraction": "56382988477479408872099029/1712725000000000000000000",
+      "is_lower_bound": false,
+      "hard_cap": 34,
+      "ten_saving_pct": 9.80936253142654,
+      "category": "internal_prelock",
+      "notes": "Exact optimum for iid proposal budget with irrevocable switch to base."
+    },
+    {
+      "name": "Two-Map Shared-History (floor)",
+      "expected_purchases": 32.45612118523636,
+      "exact_fraction": "446271666297/13750000000",
+      "is_lower_bound": true,
+      "hard_cap": null,
+      "ten_saving_pct": 8.520181476566128,
+      "category": "lower_bound",
+      "notes": "Lower bound for couplings preserving conditional laws given full round 1-2 maps."
+    },
+    {
+      "name": "Hand-Set Posterior",
+      "expected_purchases": 31.79602568,
+      "exact_fraction": null,
+      "is_lower_bound": false,
+      "hard_cap": null,
+      "ten_saving_pct": 6.621031638316377,
+      "category": "internal_prelock",
+      "notes": "Adversarial choice on the disclosed Ten state space."
+    },
+    {
+      "name": "Return (pre-lock)",
+      "expected_purchases": 31.749999994528498,
+      "exact_fraction": "1625599999719859/51200000000000",
+      "is_lower_bound": false,
+      "hard_cap": 32,
+      "ten_saving_pct": 6.485666881522392,
+      "category": "internal_prelock",
+      "notes": "Two-block proposal reader; hard cap 32 beats registered Ten cap 35."
+    },
+    {
+      "name": "Wildcard (post-lock)",
+      "expected_purchases": 30.29955396589888,
+      "exact_fraction": "47343053071717/1562500000000",
+      "is_lower_bound": false,
+      "hard_cap": 200,
+      "ten_saving_pct": 2.0091160635038094,
+      "category": "internal_postlock",
+      "notes": "Independent deferred-rank 45-table reader; cuts margin over Ten to 2.01%."
+    },
+    {
+      "name": "Ten Cap-31 (minimum cap)",
+      "expected_purchases": 29.731622762,
+      "exact_fraction": "14865811381/500000000",
+      "is_lower_bound": false,
+      "hard_cap": 31,
+      "ten_saving_pct": 0.13730162772068608,
+      "category": "optimal_capped",
+      "notes": "Smallest feasible hard budget; +0.1375% mean premium over unconstrained optimum."
+    },
+    {
+      "name": "Ten Cap-35 (study optimum)",
+      "expected_purchases": 29.69080076,
+      "exact_fraction": "742270019/25000000",
+      "is_lower_bound": false,
+      "hard_cap": 35,
+      "ten_saving_pct": 0.0,
+      "category": "optimal",
+      "notes": "Minimum expected inventory, minimum hard cap preserving optimum, minimum variance."
+    },
+    {
+      "name": "Independent Reconstruction",
+      "expected_purchases": 29.69080076,
+      "exact_fraction": "742270019/25000000",
+      "is_lower_bound": false,
+      "hard_cap": 36,
+      "ten_saving_pct": 0.0,
+      "category": "internal_postlock",
+      "notes": "Problem-only derivation attaining identical optimal mean 29.69080076 (0% gap)."
+    }
+  ],
+  "verified_sample_inventory": {
+    "bank_seed": 11,
+    "session_seed": 17,
+    "reply_seed": 83,
+    "plan": "hard_cap_35.json",
+    "capacities": [
+      2,
+      2,
+      3,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "total": 30,
+    "layer_counts": {
+      "R1": 20,
+      "R2": 8,
+      "R3": 2,
+      "R4": 0
+    },
+    "trajectory": [
+      {
+        "turn": 1,
+        "label": 11,
+        "slot": 0
+      },
+      {
+        "turn": 2,
+        "label": 9,
+        "slot": 0
+      },
+      {
+        "turn": 3,
+        "label": 6,
+        "slot": 0
+      },
+      {
+        "turn": 4,
+        "label": 7,
+        "slot": 0
+      },
+      {
+        "turn": 5,
+        "label": 11,
+        "slot": 1
+      },
+      {
+        "turn": 6,
+        "label": 11,
+        "slot": 2
+      },
+      {
+        "turn": 7,
+        "label": 8,
+        "slot": 0
+      },
+      {
+        "turn": 8,
+        "label": 18,
+        "slot": 0
+      },
+      {
+        "turn": 9,
+        "label": 13,
+        "slot": 0
+      },
+      {
+        "turn": 10,
+        "label": 3,
+        "slot": 0
+      }
+    ]
+  },
+  "sadjoli_2025": {
+    "citation": "Sadjoli et al., ACL 2025 Industry Track (pp. 619-638); arXiv:2604.27637",
+    "doi": "10.18653/v1/2025.acl-industry.44",
+    "instruction_only_tau": [
+      {
+        "dataset": "Copilot Consultancy",
+        "domain": "Internal",
+        "tau": -0.4
+      },
+      {
+        "dataset": "OpenbookQA",
+        "domain": "Open-Source",
+        "tau": -0.10541
+      },
+      {
+        "dataset": "Text-to-SQL",
+        "domain": "Internal",
+        "tau": 0.0
+      },
+      {
+        "dataset": "GSM8K",
+        "domain": "Open-Source",
+        "tau": 0.10541
+      },
+      {
+        "dataset": "MMLU (5 subj.)",
+        "domain": "Open-Source",
+        "tau": 0.4
+      },
+      {
+        "dataset": "EDDE",
+        "domain": "Internal",
+        "tau": 0.4
+      },
+      {
+        "dataset": "Copilot Help Docs",
+        "domain": "Internal",
+        "tau": 0.52704
+      },
+      {
+        "dataset": "DA Routing",
+        "domain": "Internal",
+        "tau": 0.94868
+      }
+    ],
+    "instruction_only_mean_tau": 0.23446,
+    "instruction_with_exemplar_tau": [
+      {
+        "dataset": "GSM8K",
+        "tau": -0.10541
+      },
+      {
+        "dataset": "OpenbookQA",
+        "tau": 0.4
+      },
+      {
+        "dataset": "MMLU (5 subj.)",
+        "tau": 0.8
+      }
+    ],
+    "instruction_with_exemplar_mean_tau": 0.36486
+  },
+  "collection_status": {
+    "study_id": "isolated-replay-1",
+    "outcomes_masked": true,
+    "campaign_stopped": true,
+    "panels": [
+      {
+        "code": "C1",
+        "phase": "Confirmation",
+        "role": "Primary",
+        "task": "ARC-Challenge",
+        "model": "Qwen3-4B",
+        "planned_n": 480,
+        "collected_n": 480,
+        "eligible_pool": 1086,
+        "status": "Complete (Masked)"
+      },
+      {
+        "code": "C2",
+        "phase": "Confirmation",
+        "role": "Primary",
+        "task": "CommonsenseQA",
+        "model": "SmolLM2-1.7B",
+        "planned_n": 256,
+        "collected_n": 128,
+        "eligible_pool": 1118,
+        "status": "Midpoint Verified (Masked)"
+      },
+      {
+        "code": "C3",
+        "phase": "Confirmation",
+        "role": "Primary",
+        "task": "GSM8K",
+        "model": "Qwen2.5-1.5B",
+        "planned_n": 192,
+        "collected_n": 0,
+        "eligible_pool": 1272,
+        "status": "Not Collected"
+      },
+      {
+        "code": "R1",
+        "phase": "Replication",
+        "role": "Primary",
+        "task": "ARC-Challenge",
+        "model": "Qwen3-4B",
+        "planned_n": 480,
+        "collected_n": 0,
+        "eligible_pool": 1086,
+        "status": "Not Collected"
+      },
+      {
+        "code": "R2",
+        "phase": "Replication",
+        "role": "Primary",
+        "task": "CommonsenseQA",
+        "model": "SmolLM2-1.7B",
+        "planned_n": 256,
+        "collected_n": 0,
+        "eligible_pool": 1118,
+        "status": "Not Collected"
+      },
+      {
+        "code": "R3",
+        "phase": "Replication",
+        "role": "Primary",
+        "task": "GSM8K",
+        "model": "Qwen2.5-1.5B",
+        "planned_n": 192,
+        "collected_n": 0,
+        "eligible_pool": 1272,
+        "status": "Not Collected"
+      },
+      {
+        "code": "C4",
+        "phase": "Confirmation",
+        "role": "Paired Transfer",
+        "task": "ARC-Challenge (prefix)",
+        "model": "Qwen2.5-1.5B",
+        "planned_n": 128,
+        "collected_n": 0,
+        "eligible_pool": 1086,
+        "status": "Not Collected"
+      },
+      {
+        "code": "R4",
+        "phase": "Replication",
+        "role": "Paired Transfer",
+        "task": "ARC-Challenge (prefix)",
+        "model": "Qwen2.5-1.5B",
+        "planned_n": 128,
+        "collected_n": 0,
+        "eligible_pool": 1086,
+        "status": "Not Collected"
+      }
+    ]
+  }
+}

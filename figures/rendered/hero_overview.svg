@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 590" width="1200" height="590" role="img" aria-label="Prompt Optimization Under Limited Model Access — Exact Adaptive Replay Overview">
+  <title>Prompt Optimization Under Limited Model Access — Exact Adaptive Replay Overview</title>
+  <desc>20x10 response slot lattice showing 29.69 expected prepaid responses vs 200 exhaustive slots.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="589" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <rect x="758.80" y="28.00" width="70.78" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="794.19" y="46.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Q = 20</text>
+  <rect x="829.58" y="28.00" width="70.78" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="864.97" y="46.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">K = 10</text>
+  <rect x="900.36" y="28.00" width="127.82" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="964.27" y="46.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">max p_i &lt;= 0.1</text>
+  <rect x="1028.18" y="28.00" width="127.82" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="1092.09" y="46.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Cap 35 Optimum</text>
+  <text x="44.00" y="48.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#727284" text-anchor="start" letter-spacing="1.60">EXACT ADAPTIVE REPLAY</text>
+  <text x="44.00" y="76.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22.0" font-weight="700" fill="#111116" text-anchor="start">Prepaid Stochastic Inventories Under Finite Model Access</text>
+  <line x1="44.00" y1="92.00" x2="1156.00" y2="92.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="48.00" y="118.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="600" fill="#484858" text-anchor="start">200-SLOT EXHAUSTIVE MATRIX vs. REALIZED CAP-35 PREPAID INVENTORY (T = 30)</text>
+  <rect x="48.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="48.00" y="282.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="48.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="48.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="70.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="70.00" y="282.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="70.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="70.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="92.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="92.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="92.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="114.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="114.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="114.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="136.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="136.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="136.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="158.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="158.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="158.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="180.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="180.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="180.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="202.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="202.00" y="304.00" width="18.50" height="18.50" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <rect x="202.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="224.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="224.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="246.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="246.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="268.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="268.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="290.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="290.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="312.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="312.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="334.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="334.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="356.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="356.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="378.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="378.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="400.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="400.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="422.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="422.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="444.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="444.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="466.00" y="128.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="150.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="172.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="194.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="216.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="238.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="260.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="282.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="304.00" width="18.50" height="18.50" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="0.85"/>
+  <rect x="466.00" y="326.00" width="18.50" height="18.50" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="48.00" y="362.00" width="12.00" height="12.00" fill="#7666F5" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="67.00" y="372.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Base layer (20)</text>
+  <rect x="182.50" y="362.00" width="12.00" height="12.00" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="201.50" y="372.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Layer 2+ (9.69 mean)</text>
+  <rect x="349.50" y="362.00" width="12.00" height="12.00" fill="#EEEDF3" stroke="#5B5B6B" stroke-width="1.00"/>
+  <text x="368.50" y="372.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Avoided (170.31 mean)</text>
+  <text x="635.00" y="246.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="84.0" font-weight="700" fill="#111116" text-anchor="middle" letter-spacing="-3.00">29.69</text>
+  <text x="635.00" y="280.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="12.0" font-weight="600" fill="#5040D4" text-anchor="middle">742,270,019 / 25,000,000</text>
+  <text x="635.00" y="308.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#484858" text-anchor="middle">exact minimum expected responses</text>
+  <text x="635.00" y="326.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#484858" text-anchor="middle">out of 200 exhaustive completions</text>
+  <text x="635.00" y="354.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="middle">157 integer transport tables</text>
+  <text x="635.00" y="370.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#727284" text-anchor="middle">0 live refills after cutoff</text>
+  <text x="785.00" y="118.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#484858" text-anchor="start">EXACT LAYER DECOMPOSITION · 29.6908</text>
+  <rect x="785.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="800.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="815.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="830.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="845.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="860.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="875.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="890.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="905.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="920.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="935.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="950.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="965.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="980.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="995.00" y="130.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="785.00" y="145.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="800.00" y="145.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="815.00" y="145.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="830.00" y="145.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="845.00" y="145.00" width="12.00" height="12.00" fill="#7666F5"/>
+  <rect x="860.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="875.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="890.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="905.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="920.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="935.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="950.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="965.00" y="145.00" width="12.00" height="12.00" fill="#E34D2B"/>
+  <rect x="980.00" y="145.00" width="12.00" height="12.00" fill="#C256D4"/>
+  <rect x="995.00" y="145.00" width="12.00" height="12.00" fill="#C256D4"/>
+  <text x="1020.00" y="141.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#5040D4" text-anchor="start">L1 = 20.0000</text>
+  <text x="1020.00" y="157.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#E34D2B" text-anchor="start">L2 =  7.9953</text>
+  <text x="1020.00" y="173.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#C256D4" text-anchor="start">L3+ = 1.6955</text>
+  <text x="785.00" y="212.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#484858" text-anchor="start">HONEST COMPARATOR LANDSCAPE (MEAN CALLS)</text>
+  <rect x="785.00" y="235.00" width="82.00" height="195.00" fill="#E34D2B"/>
+  <text x="826.00" y="265.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">200</text>
+  <text x="826.00" y="283.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">-85.2%</text>
+  <text x="826.00" y="448.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#111116" text-anchor="middle">Full</text>
+  <rect x="879.00" y="393.94" width="82.00" height="36.06" fill="#111116"/>
+  <text x="920.00" y="371.94" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16.0" font-weight="700" fill="#111116" text-anchor="middle">37.0</text>
+  <text x="920.00" y="386.94" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#484858" text-anchor="middle">-19.7%</text>
+  <text x="920.00" y="448.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#111116" text-anchor="middle">List*</text>
+  <rect x="973.00" y="400.46" width="82.00" height="29.54" fill="#C256D4"/>
+  <text x="1014.00" y="378.46" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16.0" font-weight="700" fill="#111116" text-anchor="middle">30.3</text>
+  <text x="1014.00" y="393.46" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#484858" text-anchor="middle">-2.0%</text>
+  <text x="1014.00" y="448.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#111116" text-anchor="middle">Wildcard</text>
+  <rect x="1067.00" y="401.05" width="82.00" height="28.95" fill="#7666F5"/>
+  <text x="1108.00" y="379.05" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16.0" font-weight="700" fill="#111116" text-anchor="middle">29.7</text>
+  <text x="1108.00" y="394.05" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#484858" text-anchor="middle">0.0%</text>
+  <text x="1108.00" y="448.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#111116" text-anchor="middle">Ten / Rec.</text>
+  <line x1="781.00" y1="430.00" x2="1153.00" y2="430.00" stroke="#111116" stroke-width="1.20"/>
+  <text x="785.00" y="468.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#727284" text-anchor="start">*Cubitt-Ding reduction (36.98); Rec. = Indep. Reconstruction (tie)</text>
+  <line x1="44.00" y1="506.00" x2="1156.00" y2="506.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="526.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">HERO · OVERVIEW</text>
+  <text x="44.00" y="545.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">Exact adaptive replay preserves the full live transcript law over 20 prompts and 10 adaptive turns with 29.69 expected prepaid responses.</text>
+  <text x="44.00" y="562.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Verified Cap-35 rational certificate (SHA-256 4fa77ba5...2357); empirical LLM campaign stopped with protected outcomes masked.</text>
+</svg>

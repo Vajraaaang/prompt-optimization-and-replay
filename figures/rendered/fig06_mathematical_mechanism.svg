@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Figure 6 — Mathematical Mechanism of Exact Causal Replay">
+  <title>Figure 6 — Mathematical Mechanism of Exact Causal Replay</title>
+  <desc>Four-stage mathematical pipeline: systematic 10-set projection, symmetry grouping, size-bias/special transport, and integer flow.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="619" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <text x="44.00" y="48.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21.0" font-weight="700" fill="#111116" text-anchor="start" letter-spacing="-0.30">Mathematical Mechanism: Projection, Symmetry &amp; Monotone Transport</text>
+  <text x="44.00" y="70.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#484858" text-anchor="start">How 157 finite rational tables cover all C(20,10)^10 adaptive histories without ever increasing prepaid stock</text>
+  <rect x="744.54" y="30.00" width="99.30" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="794.19" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">1. Project</text>
+  <rect x="843.84" y="30.00" width="120.69" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="904.18" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">2. Symmetrize</text>
+  <rect x="964.53" y="30.00" width="113.56" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="1021.31" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">3. Transport</text>
+  <rect x="1078.09" y="30.00" width="77.91" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="1117.04" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">4. Emit</text>
+  <line x1="44.00" y1="84.00" x2="1156.00" y2="84.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="104.00" width="544.00" height="200.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="104.00" width="30.00" height="200.00" fill="#111116"/>
+  <text x="63.00" y="204.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="14.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" transform="rotate(-90.0 63.00 204.00)">01</text>
+  <text x="90.00" y="130.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="12.0" font-weight="700" fill="#111116" text-anchor="start">SYSTEMATIC 10-SET PROJECTION</text>
+  <text x="90.00" y="150.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">Given weights w_i with 10 w_i &lt;= W, draw uniform phase z in [0, W).</text>
+  <text x="90.00" y="167.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">Lay 10 ticks z + rW across adjacent intervals of length 10 w_i:</text>
+  <rect x="90.00" y="190.00" width="46.00" height="34.00" fill="#E7E4FD" stroke="#111116" stroke-width="0.90"/>
+  <rect x="136.00" y="190.00" width="30.00" height="34.00" fill="#FFFFFF" stroke="#111116" stroke-width="0.90"/>
+  <rect x="166.00" y="190.00" width="50.00" height="34.00" fill="#E7E4FD" stroke="#111116" stroke-width="0.90"/>
+  <rect x="216.00" y="190.00" width="38.00" height="34.00" fill="#FFFFFF" stroke="#111116" stroke-width="0.90"/>
+  <rect x="254.00" y="190.00" width="22.00" height="34.00" fill="#E7E4FD" stroke="#111116" stroke-width="0.90"/>
+  <rect x="276.00" y="190.00" width="48.00" height="34.00" fill="#FFFFFF" stroke="#111116" stroke-width="0.90"/>
+  <rect x="324.00" y="190.00" width="42.00" height="34.00" fill="#E7E4FD" stroke="#111116" stroke-width="0.90"/>
+  <rect x="366.00" y="190.00" width="34.00" height="34.00" fill="#FFFFFF" stroke="#111116" stroke-width="0.90"/>
+  <rect x="400.00" y="190.00" width="48.00" height="34.00" fill="#E7E4FD" stroke="#111116" stroke-width="0.90"/>
+  <rect x="448.00" y="190.00" width="36.00" height="34.00" fill="#FFFFFF" stroke="#111116" stroke-width="0.90"/>
+  <rect x="484.00" y="190.00" width="40.00" height="34.00" fill="#E7E4FD" stroke="#111116" stroke-width="0.90"/>
+  <rect x="524.00" y="190.00" width="40.00" height="34.00" fill="#FFFFFF" stroke="#111116" stroke-width="0.90"/>
+  <line x1="104.00" y1="182.00" x2="104.00" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="104.00" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="151.40" y1="182.00" x2="151.40" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="151.40" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="198.80" y1="182.00" x2="198.80" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="198.80" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="246.20" y1="182.00" x2="246.20" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="246.20" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="293.60" y1="182.00" x2="293.60" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="293.60" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="341.00" y1="182.00" x2="341.00" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="341.00" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="388.40" y1="182.00" x2="388.40" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="388.40" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="435.80" y1="182.00" x2="435.80" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="435.80" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="483.20" y1="182.00" x2="483.20" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="483.20" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <line x1="530.60" y1="182.00" x2="530.60" y2="232.00" stroke="#E34D2B" stroke-width="1.80"/>
+  <circle cx="530.60" cy="182.00" r="3.20" fill="#E34D2B"/>
+  <text x="90.00" y="254.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.8" font-weight="600" fill="#5040D4" text-anchor="start">Inclusion prob: P(i in S) = 10 w_i / W   -&gt;   Uniform draw on S yields q_t(i)</text>
+  <text x="90.00" y="274.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#727284" text-anchor="start">Exact integer arithmetic; eliminates continuous rounding error.</text>
+  <rect x="612.00" y="104.00" width="544.00" height="200.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="612.00" y="104.00" width="30.00" height="200.00" fill="#7666F5"/>
+  <text x="631.00" y="204.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="14.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" transform="rotate(-90.0 631.00 204.00)">02</text>
+  <text x="658.00" y="130.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="12.0" font-weight="700" fill="#111116" text-anchor="start">GROUP EXCHANGEABILITY &amp; UNIFORM TIE-BREAKING</text>
+  <text x="658.00" y="150.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">Partition 20 labels by (seen D, active menu S); sort within each group:</text>
+  <rect x="658.00" y="170.00" width="108.00" height="56.00" fill="#7666F5" stroke="#111116" stroke-width="1.00"/>
+  <text x="712.00" y="193.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">P = D ∩ S</text>
+  <text x="712.00" y="213.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.0" font-weight="400" fill="#FFFFFF" text-anchor="middle">Size-bias zᵢ / h</text>
+  <rect x="774.00" y="170.00" width="110.00" height="56.00" fill="#C256D4" stroke="#111116" stroke-width="1.00"/>
+  <text x="829.00" y="193.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">G = D \ S</text>
+  <text x="829.00" y="213.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.0" font-weight="400" fill="#FFFFFF" text-anchor="middle">Omitted old (g)</text>
+  <rect x="892.00" y="170.00" width="122.00" height="56.00" fill="#E7E4FD" stroke="#111116" stroke-width="1.00"/>
+  <text x="953.00" y="193.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#5040D4" text-anchor="middle">F = S \ D</text>
+  <text x="953.00" y="213.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.0" font-weight="400" fill="#5040D4" text-anchor="middle">Fresh menu (s+g)</text>
+  <rect x="1022.00" y="170.00" width="112.00" height="56.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="1078.00" y="193.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#484858" text-anchor="middle">U = (D ∪ S)ᶜ</text>
+  <text x="1078.00" y="213.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.0" font-weight="400" fill="#484858" text-anchor="middle">Outside idle</text>
+  <text x="658.00" y="252.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">Break equal-credit ties uniformly within each block before lookup.</text>
+  <text x="658.00" y="272.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Orbit symmetry lifts sorted-vector moves back to exact labelled laws</text>
+  <text x="658.00" y="288.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">covering 299,295,981 labelled source states in 14,253 Cap-35 rows.</text>
+  <rect x="44.00" y="322.00" width="544.00" height="200.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="322.00" width="30.00" height="200.00" fill="#C256D4"/>
+  <text x="63.00" y="422.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="14.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" transform="rotate(-90.0 63.00 422.00)">03</text>
+  <text x="90.00" y="348.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="12.0" font-weight="700" fill="#111116" text-anchor="start">MONOTONE INTEGER TRANSPORT (z&#x27; &lt;= z)</text>
+  <text x="90.00" y="368.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">Partition by active heights &gt;= 3; solve exact integer bipartite max-flow:</text>
+  <rect x="90.00" y="392.00" width="160.00" height="26.00" fill="#FFFFFF" stroke="#111116" stroke-width="1.00"/>
+  <text x="100.00" y="409.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#111116" text-anchor="start">x_1: (..., 2, 2, 3)</text>
+  <rect x="90.00" y="428.00" width="160.00" height="26.00" fill="#FFFFFF" stroke="#111116" stroke-width="1.00"/>
+  <text x="100.00" y="445.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#111116" text-anchor="start">x_2: (..., 1, 2, 3)</text>
+  <rect x="90.00" y="464.00" width="160.00" height="26.00" fill="#FFFFFF" stroke="#111116" stroke-width="1.00"/>
+  <text x="100.00" y="481.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#111116" text-anchor="start">x_3: (..., 1, 1, 3)</text>
+  <rect x="368.00" y="406.00" width="194.00" height="28.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.10"/>
+  <text x="378.00" y="424.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#5040D4" text-anchor="start">(y_1, tag): (..., 1, 2, 3)</text>
+  <rect x="368.00" y="450.00" width="194.00" height="28.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.10"/>
+  <text x="378.00" y="468.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#5040D4" text-anchor="start">(y_2, tag): (..., 1, 1, 3)</text>
+  <line x1="250.00" y1="405.00" x2="366.00" y2="418.00" stroke="#7666F5" stroke-width="1.80" marker-end="url(#arrow-indigo)"/>
+  <line x1="250.00" y1="405.00" x2="366.00" y2="460.00" stroke="#727284" stroke-width="1.10" stroke-dasharray="3 2" marker-end="url(#arrow-ink)"/>
+  <line x1="250.00" y1="441.00" x2="366.00" y2="422.00" stroke="#7666F5" stroke-width="1.50" marker-end="url(#arrow-indigo)"/>
+  <line x1="250.00" y1="441.00" x2="366.00" y2="462.00" stroke="#7666F5" stroke-width="1.30" marker-end="url(#arrow-indigo)"/>
+  <line x1="250.00" y1="477.00" x2="366.00" y2="466.00" stroke="#7666F5" stroke-width="1.80" marker-end="url(#arrow-indigo)"/>
+  <text x="308.00" y="394.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#5040D4" text-anchor="middle">x &gt;= y only</text>
+  <text x="90.00" y="508.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#111116" text-anchor="start">Credits may be discarded, NEVER created. Stored as integer wheels.</text>
+  <rect x="612.00" y="322.00" width="544.00" height="200.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="612.00" y="322.00" width="30.00" height="200.00" fill="#E34D2B"/>
+  <text x="631.00" y="422.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="14.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" transform="rotate(-90.0 631.00 422.00)">04</text>
+  <text x="658.00" y="348.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="12.0" font-weight="700" fill="#111116" text-anchor="start">POSTERIOR INVARIANT &amp; INDUCTIVE EXACTNESS</text>
+  <text x="658.00" y="370.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">For h &lt;= 8 remaining turns and s = 10 - |D| blank bins:</text>
+  <rect x="658.00" y="384.00" width="474.00" height="52.00" fill="#FFFFFF" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="670.00" y="404.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#111116" text-anchor="start">1. Seen labels z_D ~ Multinomial(h throws on |D| named + s blanks)</text>
+  <text x="670.00" y="424.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#5040D4" text-anchor="start">2. Unused (10+s) labels | a = h - sum(z_D) ~ Table(s, a) permuted</text>
+  <text x="658.00" y="458.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#111116" text-anchor="start">Tag winner i* -&gt; decrement z[i*], return reply[i*, used[i*]], increment used[i*].</text>
+  <text x="658.00" y="479.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Query complexity: O(Q log Q) sort + O(log d) binary search per turn.</text>
+  <text x="658.00" y="499.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Compile once (~1.9s CPU): 157 tables, 29,925 positive edges (Cap-35).</text>
+  <line x1="44.00" y1="542.00" x2="1156.00" y2="542.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="562.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">FIG. 06</text>
+  <text x="44.00" y="581.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">Four-stage mechanism implementing exact adaptive replay via systematic projection, orbit symmetry, monotone integer flows, and posterior induction.</text>
+  <text x="44.00" y="598.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Implemented in src/prompt_replay/{projection,transport,allocation,replay}.py; verified in verification/scripts/verify_theory.py.</text>
+</svg>

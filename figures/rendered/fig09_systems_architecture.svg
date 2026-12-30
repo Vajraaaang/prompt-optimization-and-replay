@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" width="1200" height="610" role="img" aria-label="Figure 9 — Software Modules and Verification Architecture">
+  <title>Figure 9 — Software Modules and Verification Architecture</title>
+  <desc>Implemented Python standard-library architecture of prompt_replay showing compile-time, query-time, and verification layers.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="609" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <text x="44.00" y="48.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21.0" font-weight="700" fill="#111116" text-anchor="start" letter-spacing="-0.30">Implemented Software &amp; Verification Architecture</text>
+  <text x="44.00" y="70.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#484858" text-anchor="start">Zero-dependency Python standard-library package separating offline compilation, private runtime replay, and rational proof audits</text>
+  <rect x="793.93" y="30.00" width="106.43" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="847.15" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Stdlib Only</text>
+  <rect x="900.36" y="30.00" width="127.82" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="964.27" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">SHA-256 Locked</text>
+  <rect x="1028.18" y="30.00" width="127.82" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="1092.09" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">3 Audit Layers</text>
+  <line x1="44.00" y1="84.00" x2="1156.00" y2="84.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="112.00" width="232.00" height="392.00" fill="#F7F7FB" stroke="#111116" stroke-width="1.10"/>
+  <rect x="44.00" y="112.00" width="232.00" height="30.00" fill="#111116"/>
+  <text x="56.00" y="131.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="start">1. RATIONAL CERTIFICATES</text>
+  <rect x="58.00" y="158.00" width="204.00" height="58.00" fill="#FFFFFF" stroke="#7666F5" stroke-width="1.20"/>
+  <text x="68.00" y="181.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5040D4" text-anchor="start">hard_cap_35.json</text>
+  <text x="68.00" y="201.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Study opt · Cap 35 · 14 KB</text>
+  <rect x="58.00" y="232.00" width="204.00" height="58.00" fill="#FFFFFF" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="68.00" y="255.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">hard_cap_31..34.json</text>
+  <text x="68.00" y="275.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Frontier caps 31-34</text>
+  <rect x="58.00" y="306.00" width="204.00" height="58.00" fill="#FFFFFF" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="68.00" y="329.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">hard_cap_tails.json</text>
+  <text x="68.00" y="349.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Sharp P(T &gt; b) profiles</text>
+  <rect x="58.00" y="380.00" width="204.00" height="58.00" fill="#FFFFFF" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="68.00" y="403.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">adaptive_general_ten...</text>
+  <text x="68.00" y="423.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Initial opt · Cap 36</text>
+  <text x="58.00" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#5040D4" text-anchor="start">SHA-256 checked on load.</text>
+  <text x="58.00" y="484.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#727284" text-anchor="start">Exact Fractions; zero floats.</text>
+  <line x1="276.00" y1="250.00" x2="316.00" y2="250.00" stroke="#111116" stroke-width="1.60" marker-end="url(#arrow-ink)"/>
+  <rect x="320.00" y="112.00" width="424.00" height="392.00" fill="#F7F7FB" stroke="#7666F5" stroke-width="1.20"/>
+  <rect x="320.00" y="112.00" width="424.00" height="30.00" fill="#7666F5"/>
+  <text x="334.00" y="131.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="start">2. CORE PACKAGE  ·  src/prompt_replay/</text>
+  <rect x="336.00" y="156.00" width="392.00" height="134.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="348.00" y="175.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#5040D4" text-anchor="start">OFFLINE COMPILATION (ONCE PER PROCESS · ~1.9s)</text>
+  <rect x="348.00" y="188.00" width="178.00" height="86.00" fill="#FFFFFF" stroke="#111116" stroke-width="1.00"/>
+  <text x="358.00" y="208.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">allocation.py</text>
+  <text x="358.00" y="226.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">unpack(), marks(),</text>
+  <text x="358.00" y="242.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">initial/second/ordinary,</text>
+  <text x="358.00" y="258.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#5040D4" text-anchor="start">Plan, Archive</text>
+  <rect x="538.00" y="188.00" width="178.00" height="86.00" fill="#FFFFFF" stroke="#111116" stroke-width="1.00"/>
+  <text x="548.00" y="208.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">transport.py</text>
+  <text x="548.00" y="226.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">masses(), split(),</text>
+  <text x="548.00" y="242.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">flow() max-flow + cut,</text>
+  <text x="548.00" y="258.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="600" fill="#5040D4" text-anchor="start">wheel(), pick(), Urn</text>
+  <rect x="336.00" y="304.00" width="392.00" height="184.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="348.00" y="323.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#111116" text-anchor="start">PRIVATE RUNTIME &amp; BASELINES (O(Q log Q) PER TURN)</text>
+  <rect x="348.00" y="336.00" width="178.00" height="70.00" fill="#FFFFFF" stroke="#111116" stroke-width="1.00"/>
+  <text x="358.00" y="355.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">projection.py</text>
+  <text x="358.00" y="373.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">project() 10-set phase</text>
+  <text x="358.00" y="390.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">RankPlan, max_cdf()</text>
+  <rect x="538.00" y="336.00" width="178.00" height="70.00" fill="#FFFFFF" stroke="#7666F5" stroke-width="1.10"/>
+  <text x="548.00" y="355.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#5040D4" text-anchor="start">replay.py</text>
+  <text x="548.00" y="373.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">Reader, purchase(),</text>
+  <text x="548.00" y="390.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">seal(), open_session()</text>
+  <rect x="348.00" y="414.00" width="368.00" height="64.00" fill="#FFFFFF" stroke="#C256D4" stroke-width="1.00"/>
+  <text x="358.00" y="433.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#C256D4" text-anchor="start">baselines.py</text>
+  <text x="358.00" y="450.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">ListArchive (Cubitt-Ding), Switch dual cert,</text>
+  <text x="358.00" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#484858" text-anchor="start">independent-stock floors, baseline_table()</text>
+  <line x1="744.00" y1="224.00" x2="784.00" y2="224.00" stroke="#7666F5" stroke-width="1.60" marker-end="url(#arrow-indigo)"/>
+  <line x1="744.00" y1="396.00" x2="784.00" y2="396.00" stroke="#111116" stroke-width="1.60" marker-end="url(#arrow-ink)"/>
+  <rect x="788.00" y="112.00" width="368.00" height="392.00" fill="#F7F7FB" stroke="#E34D2B" stroke-width="1.10"/>
+  <rect x="788.00" y="112.00" width="368.00" height="30.00" fill="#E34D2B"/>
+  <text x="802.00" y="131.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="start">3. INDEPENDENT AUDIT &amp; OUTPUTS</text>
+  <rect x="802.00" y="154.00" width="340.00" height="74.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="814.00" y="173.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#7666F5" text-anchor="start">LAYER A · EXACT RATIONAL AUDIT</text>
+  <text x="814.00" y="189.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="start">verification.py + verify_theory.py</text>
+  <text x="814.00" y="205.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">Checks all 157 tables, labelled masses,</text>
+  <text x="814.00" y="219.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">monotonicity &amp; hard-cap converse (30..35).</text>
+  <rect x="802.00" y="238.00" width="340.00" height="74.00" fill="#F7E7FA" stroke="#C256D4" stroke-width="1.00"/>
+  <text x="814.00" y="257.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#C256D4" text-anchor="start">LAYER B · EXHAUSTIVE SMALL CASES</text>
+  <text x="814.00" y="273.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="start">verify_small_exhaustive.py</text>
+  <text x="814.00" y="289.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">Enumerates 100% of hidden stocks &amp; coins</text>
+  <text x="814.00" y="303.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">on small adaptive (q,k,n) policies.</text>
+  <rect x="802.00" y="322.00" width="340.00" height="74.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="814.00" y="341.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#111116" text-anchor="start">LAYER C · SEEDED INTEGRATION &amp; MC</text>
+  <text x="814.00" y="357.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="start">tests/ + examples/</text>
+  <text x="814.00" y="373.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">Tests slot uniqueness, invalid weights,</text>
+  <text x="814.00" y="387.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">early stop, cap compliance &amp; MC sanity.</text>
+  <rect x="802.00" y="406.00" width="340.00" height="74.00" fill="#FFFFFF" stroke="#484858" stroke-width="1.00"/>
+  <text x="814.00" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#484858" text-anchor="start">MACHINE-READABLE OUTPUTS</text>
+  <text x="814.00" y="441.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="start">figures/data/verified_metrics.json</text>
+  <text x="814.00" y="457.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">Drives all quantitative plots &amp; audit logs</text>
+  <text x="814.00" y="471.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.3" font-weight="400" fill="#484858" text-anchor="start">without manual transcription.</text>
+  <line x1="44.00" y1="532.00" x2="1156.00" y2="532.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="552.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">FIG. 09</text>
+  <text x="44.00" y="571.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">End-to-end software architecture linking SHA-256-locked rational certificates, compilation, private replay, and three independent verification layers.</text>
+  <text x="44.00" y="588.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Repository implementation under src/prompt_replay/, verification/scripts/, tests/, and figures/source/.</text>
+</svg>

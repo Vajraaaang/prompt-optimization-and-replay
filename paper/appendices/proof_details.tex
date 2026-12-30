@@ -1,0 +1,19 @@
+\section{Detailed Proofs and Finite Certificate Verification}
+\label{app:proofs}
+
+\subsection{Proof of Theorem~\ref{thm:opt} (Equal-Price Lower Bound)}
+Clip each random prepaid capacity $C_i$ at $10$ and define $R_t = \#\{i \in [20] : C_i \ge t\}$. Intersecting the $\binom{20}{10}$ constant-menu feasibility events $\sum_{i \in S} C_i \ge 10$ a.s.\ shows that the ten smallest coordinates sum to at least $10$ (so $R_1 \ge 11$), while the ten largest contribute at least $10 + \sum_{t=2}^{10} \min(10, R_t)$, giving $\sum_i C_i \ge 20 + \sum_{t=2}^{10} \min(10, R_t)$ almost surely.
+
+For $t = 2$, on a uniformly random fixed $10$-menu independent of $C$, a repeat occurs with probability $1 - p_0 = 1 - 10!/10^{10}$, bounded above by $\mathbb{E}[f(R_2)]$ with $f(j) = 1 - \binom{20-j}{10}/\binom{20}{10}$. Concavity of $f$ yields the supporting secant through $j \in \{7, 8\}$:
+\[
+\min(10, j) \ge 7 + \frac{f(j) - f(7)}{f(8) - f(7)},
+\]
+with equality strictly at $j \in \{7, 8\}$, giving $\mathbb{E}[\min(10, R_2)] \ge 7.995253376$.
+
+For $t \ge 3$, letting $D_t$ count menu labels drawn $\ge t$ times, $D_t \le \lfloor 10/t \rfloor \le 3$ deterministically and $\mathbb{E}[H_t \mid R_t = j] = j/2$, so $\mathbb{E}[D_t \mid R_t = j] \le \min(j/2, \lfloor 10/t \rfloor) \le \min(j, 10)/2$. Summing $2\mathbb{E}[D_t] = 20\Pr(\mathrm{Bin}(10, 0.1) \ge t)$ over $t = 3,\dots,10$ yields $20\,\mathbb{E}[(\mathrm{Bin}(10, 0.1)-2)_+] = 1.695547384$. Adding $20 + 7.995253376 + 1.695547384 = 29.69080076$ completes the lower bound.
+
+\subsection{Proof of Theorem~\ref{thm:obs} (Turn-1 Obstruction)}
+Under $Z \sim \mathrm{Bin}(9, 0.1)$ on the first emitted label $i_1$, domination $Z \ge X \sim \mathrm{Bin}(9, 0.1)$ forces $Z = X$ a.s.\ on a repeated menu. On $\{Z=0\}$, tightness of layers $\ge 3$ forces every $9$-subset of the $19$ exchangeable unused labels to match the high-count law of $9$ uniform draws into $9$ bins, prohibiting $4$ simultaneous high labels. Inclusion-exclusion over $j \in \{0, 1, 2, 3\}$ then yields $\Pr(\text{no high label} \mid Z=0) = -19{,}360/9^9 < 0$.
+
+\subsection{Hard-Budget Finite Converse (Theorem~\ref{thm:cap})}
+For $T \le B \le 35$, $T \ge L(H, j) = 20 + \min(10, j) + e(H)$ where $e(H) = \sum_{a \in H}(a-2)$. For score $w$ on the $20$ feasible high histograms $\mathcal{H}$, define $Z_w(H) = \sum_h A_{Hh}\max_{t \preceq h} w(t)$. For $B = 30$, solving $Aw = g$ with $g(\varnothing) = 0$ and $g(H) = \binom{10+e(H)}{10}$ verifies $Z_w(H) \le \binom{20-j}{10}$ across all $148$ feasible pairs $(H, j)$, yielding TV lower bound $154{,}314{,}013 / 2{,}011{,}225{,}000{,}000$. For $B \in \{31,\dots,35\}$, taking $r=8$ ($B=31$) or $r=7$ ($B \ge 32$), $d=\binom{19-r}{9}$, $\ell(j)=\min(10,j)+\binom{20-j}{10}/d$, and $w(t)=2e(t)+\beta(t)$ where $(A\beta)(H)=\ell(\min(r, B-20-e(H)))-\ell(r)$, \texttt{verification/scripts/verify\_hard\_cap.py} checks $211, 302, 422, 588, 803$ pairs respectively with exact rational arithmetic and audits all $157$ compiled tables for every budget.

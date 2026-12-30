@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Figure 4 — Adaptive Decision Tree and the First-Step Posterior Obstruction">
+  <title>Figure 4 — Adaptive Decision Tree and the First-Step Posterior Obstruction</title>
+  <desc>Illustrates history-dependent menu adaptation and why naive marginal reservation fails at -19360/9^9.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="619" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <text x="44.00" y="48.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21.0" font-weight="700" fill="#111116" text-anchor="start" letter-spacing="-0.30">Adaptive Decision Paths &amp; Why Single-Step Marginals Fail</text>
+  <text x="44.00" y="70.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#484858" text-anchor="start">History-dependent requests couple hidden inventory layers; naive Binomial(9, 0.1) reservation is algebraically impossible</text>
+  <rect x="715.50" y="30.00" width="134.95" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="782.98" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">History H_{t-1}</text>
+  <rect x="850.45" y="30.00" width="184.86" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="942.88" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Obstruction -19360/9^9</text>
+  <rect x="1035.31" y="30.00" width="120.69" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="1095.65" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Joint h=9 Fix</text>
+  <line x1="44.00" y1="84.00" x2="1156.00" y2="84.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="106.00" width="610.00" height="418.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="62.00" y="132.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#111116" text-anchor="start">A. RESPONSE-DEPENDENT ADAPTIVE TRAJECTORY</text>
+  <rect x="68.00" y="284.00" width="128.00" height="72.00" fill="#7666F5" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="132.00" y="308.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">Turn t = 1</text>
+  <text x="132.00" y="327.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="400" fill="#FFFFFF" text-anchor="middle">q_1 = Unif(S_1)</text>
+  <text x="132.00" y="345.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#E7E4FD" text-anchor="middle">10 prompts</text>
+  <path d="M 196 306 C 232 306, 232 218, 268 218" fill="none" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <path d="M 196 334 C 232 334, 232 418, 268 418" fill="none" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <text x="202.00" y="216.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5040D4" text-anchor="start">Y₁ = &#x27;A&#x27;</text>
+  <text x="202.00" y="428.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#C256D4" text-anchor="start">Y₁ = &#x27;C&#x27;</text>
+  <rect x="272.00" y="172.00" width="166.00" height="92.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.20"/>
+  <text x="284.00" y="193.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#5040D4" text-anchor="start">Turn t = 2  (g = 0)</text>
+  <text x="284.00" y="212.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">i_1 retained in S_2</text>
+  <text x="284.00" y="230.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Repeat prob = 1/10</text>
+  <text x="284.00" y="248.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Fresh prob  = 9/10</text>
+  <rect x="272.00" y="372.00" width="166.00" height="92.00" fill="#F7E7FA" stroke="#C256D4" stroke-width="1.20"/>
+  <text x="284.00" y="393.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#C256D4" text-anchor="start">Turn t = 2  (g = 1)</text>
+  <text x="284.00" y="412.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">i_1 omitted from S_2</text>
+  <text x="284.00" y="430.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Repeat prob = 0</text>
+  <text x="284.00" y="448.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Fresh prob  = 1</text>
+  <path d="M 438 202 L 474 184" fill="none" stroke="#7666F5" stroke-width="1.20" marker-end="url(#arrow-ink)"/>
+  <path d="M 438 234 L 474 252" fill="none" stroke="#7666F5" stroke-width="1.20" marker-end="url(#arrow-ink)"/>
+  <rect x="478.00" y="160.00" width="156.00" height="48.00" fill="#FFFFFF" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="488.00" y="180.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">t=3..10: (s=9, h=8)</text>
+  <text x="488.00" y="197.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">repeat i_1</text>
+  <rect x="478.00" y="228.00" width="156.00" height="48.00" fill="#FFFFFF" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="488.00" y="248.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">t=3..10: (s=8, h=8)</text>
+  <text x="488.00" y="265.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">fresh i_2</text>
+  <path d="M 438 402 L 474 384" fill="none" stroke="#C256D4" stroke-width="1.20" marker-end="url(#arrow-ink)"/>
+  <path d="M 438 434 L 474 452" fill="none" stroke="#C256D4" stroke-width="1.20" marker-end="url(#arrow-ink)"/>
+  <rect x="478.00" y="360.00" width="156.00" height="48.00" fill="#FFFFFF" stroke="#C256D4" stroke-width="1.00"/>
+  <text x="488.00" y="380.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">t=3..10: (s=8, h=8)</text>
+  <text x="488.00" y="397.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">fresh i_2, i_1 kept</text>
+  <rect x="478.00" y="428.00" width="156.00" height="48.00" fill="#FFFFFF" stroke="#C256D4" stroke-width="1.00"/>
+  <text x="488.00" y="448.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">May return to i_1</text>
+  <text x="488.00" y="465.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">at any t &gt;= 3!</text>
+  <text x="68.00" y="500.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="600" fill="#111116" text-anchor="start">Key insight: Both branches (g=0 and g=1) must be served from the SAME post-t=1 hidden stock!</text>
+  <rect x="674.00" y="106.00" width="482.00" height="418.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="692.00" y="132.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#111116" text-anchor="start">B. ALGEBRAIC OBSTRUCTION AT h = 9 &amp; REPAIR</text>
+  <rect x="692.00" y="150.00" width="446.00" height="174.00" fill="#FDEBE7" stroke="#E34D2B" stroke-width="1.20"/>
+  <text x="706.00" y="172.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#E34D2B" text-anchor="start">NAIVE MARGINAL RESERVATION  (FAILS)</text>
+  <text x="706.00" y="194.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="start">Assume first winner i_1 keeps exact Bin(9, 0.1) credit x.</text>
+  <text x="706.00" y="213.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">On x = 0 (mass 0.387420489), the other 9 menu labels</text>
+  <text x="706.00" y="230.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">must absorb all 9 remaining draws with tight high layer.</text>
+  <text x="706.00" y="250.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Inclusion-exclusion over 19 exchangeable unused labels:</text>
+  <rect x="704.00" y="260.00" width="422.00" height="50.00" fill="#FFFFFF" stroke="#E34D2B" stroke-width="1.00"/>
+  <text x="714.00" y="280.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#111116" text-anchor="start">P(no high | x=0) = Σ_{j=0..3} (-1)ʲ C(19,j) P(X₁..Xⱼ ≥ 3)</text>
+  <text x="714.00" y="300.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#E34D2B" text-anchor="start">= -19,360 / 9⁹ = -0.00004997... &lt; 0   (IMPOSSIBLE)</text>
+  <line x1="915.00" y1="324.00" x2="915.00" y2="350.00" stroke="#7666F5" stroke-width="1.80" marker-end="url(#arrow-indigo)"/>
+  <rect x="692.00" y="354.00" width="446.00" height="152.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.20"/>
+  <text x="706.00" y="376.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#5040D4" text-anchor="start">SPECIAL h = 9 JOINT TRANSITION  (EXACT REPAIR)</text>
+  <text x="706.00" y="398.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">Shift mass from x = 0 to x = 1 in table (-1, 0):</text>
+  <text x="706.00" y="424.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#484858" text-anchor="start">Bin(9,0.1) x=0:</text>
+  <rect x="832.00" y="412.00" width="118.00" height="14.00" fill="#E34D2B"/>
+  <text x="958.00" y="424.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="700" fill="#E34D2B" text-anchor="start">0.387420</text>
+  <text x="706.00" y="446.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="400" fill="#484858" text-anchor="start">Special x=0:</text>
+  <rect x="832.00" y="434.00" width="106.00" height="14.00" fill="#7666F5"/>
+  <rect x="938.00" y="434.00" width="12.00" height="14.00" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.80"/>
+  <text x="958.00" y="446.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#5040D4" text-anchor="start">0.350477 (+0.0369 → x=1)</text>
+  <text x="706.00" y="474.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111116" text-anchor="start">At t = 2, couple (i_1 + 19 unused) jointly across g = 0, 1</text>
+  <text x="706.00" y="492.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">to restore exact ordinary multinomial invariant at h = 8.</text>
+  <line x1="44.00" y1="538.00" x2="1156.00" y2="538.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="558.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">FIG. 04</text>
+  <text x="44.00" y="577.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">Matching single-step marginals cannot guarantee full adaptive transcripts; reserving exact Bin(9,0.1) after turn 1 yields negative probability -19360/9^9.</text>
+  <text x="44.00" y="594.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Proof in research/proofs.md and research/ten_replay.md; first-reservation quantitative floor b = 693/296,875,000.</text>
+</svg>

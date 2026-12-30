@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Figure 8 — Hard-Budget Feasibility Frontier and Inventory Dispersion">
+  <title>Figure 8 — Hard-Budget Feasibility Frontier and Inventory Dispersion</title>
+  <desc>Left: Minimum expected inventory as a function of hard cap B (infeasible for B&lt;=30, discrete verified points at B=31..35). Right: Realized total PMFs for Cap-31 vs Cap-35.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="629" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <text x="44.00" y="48.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21.0" font-weight="700" fill="#111116" text-anchor="start" letter-spacing="-0.30">Hard-Budget Frontier &amp; Realized Inventory Dispersion</text>
+  <text x="44.00" y="70.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#484858" text-anchor="start">Cap &lt;= 30 is provably infeasible; Cap 31 costs +0.1375% above optimum; Cap 35 is the smallest cap preserving exact minimum mean</text>
+  <rect x="686.98" y="30.00" width="177.73" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="775.85" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Cap &lt;= 30: Infeasible</text>
+  <rect x="864.71" y="30.00" width="142.08" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="935.75" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Cap 31: +0.1375%</text>
+  <rect x="1006.79" y="30.00" width="149.21" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="1081.39" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Cap 35: Exact Opt</text>
+  <line x1="44.00" y1="84.00" x2="1156.00" y2="84.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="106.00" width="566.00" height="428.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="62.00" y="132.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">A. HARD-BUDGET PARETO FRONTIER (EXACT DISCRETE VALUES)</text>
+  <text x="62.00" y="150.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Excess expected responses above unrestricted optimum 29.69080076 (log scale)</text>
+  <rect x="122.00" y="180.00" width="111.15" height="266.00" fill="url(#hatch-vermilion)" stroke="#E34D2B" stroke-width="1.00"/>
+  <rect x="130.00" y="248.00" width="95.15" height="86.00" fill="#FDEBE7" stroke="#E34D2B" stroke-width="1.00"/>
+  <text x="177.57" y="270.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#E34D2B" text-anchor="middle">INFEASIBLE</text>
+  <text x="177.57" y="289.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.0" font-weight="700" fill="#111116" text-anchor="middle">B ≤ 30</text>
+  <text x="177.57" y="308.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="400" fill="#484858" text-anchor="middle">TV gap ≥</text>
+  <text x="177.57" y="323.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.2" font-weight="700" fill="#E34D2B" text-anchor="middle">7.67e-5</text>
+  <line x1="122.00" y1="382.59" x2="578.00" y2="382.59" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="114.00" y="386.59" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">1e-9</text>
+  <line x1="122.00" y1="336.94" x2="578.00" y2="336.94" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="114.00" y="340.94" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">1e-7</text>
+  <line x1="122.00" y1="291.29" x2="578.00" y2="291.29" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="114.00" y="295.29" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">1e-5</text>
+  <line x1="122.00" y1="245.65" x2="578.00" y2="245.65" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="114.00" y="249.65" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">1e-3</text>
+  <line x1="122.00" y1="200.00" x2="578.00" y2="200.00" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="114.00" y="204.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">1e-1</text>
+  <line x1="122.00" y1="424.00" x2="578.00" y2="424.00" stroke="#7666F5" stroke-width="1.20" stroke-dasharray="5 3"/>
+  <text x="114.00" y="428.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#5040D4" text-anchor="end">0 (exact)</text>
+  <line x1="122.00" y1="180.00" x2="122.00" y2="446.00" stroke="#111116" stroke-width="1.20"/>
+  <line x1="122.00" y1="446.00" x2="578.00" y2="446.00" stroke="#111116" stroke-width="1.20"/>
+  <line x1="150.50" y1="446.00" x2="150.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="150.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#E34D2B" text-anchor="middle">29</text>
+  <line x1="207.50" y1="446.00" x2="207.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="207.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#E34D2B" text-anchor="middle">30</text>
+  <line x1="264.50" y1="446.00" x2="264.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="264.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="middle">31</text>
+  <line x1="321.50" y1="446.00" x2="321.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="321.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#111116" text-anchor="middle">32</text>
+  <line x1="378.50" y1="446.00" x2="378.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="378.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#111116" text-anchor="middle">33</text>
+  <line x1="435.50" y1="446.00" x2="435.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="435.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#111116" text-anchor="middle">34</text>
+  <line x1="492.50" y1="446.00" x2="492.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="492.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="middle">35</text>
+  <line x1="549.50" y1="446.00" x2="549.50" y2="451.00" stroke="#111116" stroke-width="1.00"/>
+  <text x="549.50" y="466.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="500" fill="#111116" text-anchor="middle">36</text>
+  <text x="350.00" y="486.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="middle">Maximum Permitted Prepaid Responses (Hard Cap B)</text>
+  <text x="62.00" y="313.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#484858" text-anchor="middle" transform="rotate(-90.0 62.00 313.00)">Mean Premium E[T] - 29.69080076</text>
+  <circle cx="264.50" cy="208.88" r="6.00" fill="#C256D4" stroke="#FFFFFF" stroke-width="1.50"/>
+  <text x="268.50" y="196.88" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#C256D4" text-anchor="middle">+0.04082</text>
+  <circle cx="321.50" cy="273.99" r="6.00" fill="#7666F5" stroke="#FFFFFF" stroke-width="1.50"/>
+  <text x="327.50" y="261.99" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#7666F5" text-anchor="middle">+5.73e-5</text>
+  <circle cx="378.50" cy="322.58" r="6.00" fill="#7666F5" stroke="#FFFFFF" stroke-width="1.50"/>
+  <text x="384.50" y="310.58" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#7666F5" text-anchor="middle">+4.26e-7</text>
+  <circle cx="435.50" cy="367.68" r="6.00" fill="#7666F5" stroke="#FFFFFF" stroke-width="1.50"/>
+  <text x="441.50" y="355.68" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#7666F5" text-anchor="middle">+4.5e-9</text>
+  <circle cx="492.50" cy="424.00" r="6.00" fill="#7666F5" stroke="#FFFFFF" stroke-width="1.50"/>
+  <text x="484.50" y="410.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#5040D4" text-anchor="end">Exact 0 (min cap)</text>
+  <circle cx="549.50" cy="424.00" r="5.00" fill="#FFFFFF" stroke="#7666F5" stroke-width="1.80"/>
+  <text x="549.50" y="412.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.5" font-weight="400" fill="#484858" text-anchor="middle">Cap 36</text>
+  <text x="62.00" y="520.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="400" fill="#727284" text-anchor="start">Discrete integer budgets only (no unsupported interpolation between integer caps).</text>
+  <rect x="626.00" y="106.00" width="530.00" height="428.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="644.00" y="132.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">B. REALIZED TOTAL INVENTORY PMF  ·  CAP-31 vs. CAP-35</text>
+  <text x="644.00" y="150.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Exact probability mass P(T = t); convex-order minimum-variance plans</text>
+  <line x1="688.00" y1="408.00" x2="1126.00" y2="408.00" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="680.00" y="412.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">0.0</text>
+  <line x1="688.00" y1="364.92" x2="1126.00" y2="364.92" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="680.00" y="368.92" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">0.1</text>
+  <line x1="688.00" y1="321.85" x2="1126.00" y2="321.85" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="680.00" y="325.85" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">0.2</text>
+  <line x1="688.00" y1="278.77" x2="1126.00" y2="278.77" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="680.00" y="282.77" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">0.3</text>
+  <line x1="688.00" y1="235.69" x2="1126.00" y2="235.69" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="680.00" y="239.69" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">0.4</text>
+  <line x1="688.00" y1="192.62" x2="1126.00" y2="192.62" stroke="#C4C4D2" stroke-width="0.80" stroke-dasharray="3 3"/>
+  <text x="680.00" y="196.62" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="400" fill="#727284" text-anchor="end">0.5</text>
+  <line x1="688.00" y1="184.00" x2="688.00" y2="408.00" stroke="#111116" stroke-width="1.20"/>
+  <line x1="688.00" y1="408.00" x2="1126.00" y2="408.00" stroke="#111116" stroke-width="1.20"/>
+  <rect x="716.88" y="406.00" width="18.00" height="2.00" fill="#7666F5"/>
+  <text x="715.38" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">28</text>
+  <rect x="750.62" y="236.30" width="18.00" height="171.70" fill="#C256D4"/>
+  <text x="757.12" y="231.30" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.0" font-weight="700" fill="#C256D4" text-anchor="middle">0.40</text>
+  <rect x="771.62" y="214.51" width="18.00" height="193.49" fill="#7666F5"/>
+  <text x="783.12" y="209.51" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.0" font-weight="700" fill="#5040D4" text-anchor="middle">0.45</text>
+  <text x="770.12" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">29</text>
+  <rect x="805.38" y="205.02" width="18.00" height="202.98" fill="#C256D4"/>
+  <text x="811.88" y="200.02" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.0" font-weight="700" fill="#C256D4" text-anchor="middle">0.47</text>
+  <rect x="826.38" y="227.04" width="18.00" height="180.96" fill="#7666F5"/>
+  <text x="837.88" y="222.04" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.0" font-weight="700" fill="#5040D4" text-anchor="middle">0.42</text>
+  <text x="824.88" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">30</text>
+  <rect x="860.12" y="351.91" width="18.00" height="56.09" fill="#C256D4"/>
+  <text x="866.62" y="346.91" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.0" font-weight="700" fill="#C256D4" text-anchor="middle">0.13</text>
+  <rect x="881.12" y="356.57" width="18.00" height="51.43" fill="#7666F5"/>
+  <text x="892.62" y="351.57" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.0" font-weight="700" fill="#5040D4" text-anchor="middle">0.12</text>
+  <text x="879.62" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">31</text>
+  <rect x="935.88" y="403.35" width="18.00" height="4.65" fill="#7666F5"/>
+  <text x="934.38" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">32</text>
+  <rect x="990.62" y="406.00" width="18.00" height="2.00" fill="#7666F5"/>
+  <text x="989.12" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">33</text>
+  <rect x="1045.38" y="406.00" width="18.00" height="2.00" fill="#7666F5"/>
+  <text x="1043.88" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">34</text>
+  <rect x="1100.12" y="406.00" width="18.00" height="2.00" fill="#7666F5"/>
+  <text x="1098.62" y="425.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#111116" text-anchor="middle">35</text>
+  <text x="907.00" y="444.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="middle">Realized Total Prepaid Responses T</text>
+  <rect x="688.00" y="457.00" width="11.00" height="11.00" fill="#C256D4" stroke="#C256D4" stroke-width="1.00"/>
+  <text x="706.00" y="466.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Cap-31 (Var = 0.4568, max 31)</text>
+  <rect x="920.00" y="457.00" width="11.00" height="11.00" fill="#7666F5" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="938.00" y="466.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Cap-35 (Var = 0.5185, max 35)</text>
+  <rect x="648.00" y="480.00" width="486.00" height="42.00" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="658.00" y="497.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="8.9" font-weight="400" fill="#484858" text-anchor="start">Cap-35 tails: P(32)=1.09e-2 · P(33)=2.46e-5 · P(34)=1.80e-7 · P(35)=2.0e-9</text>
+  <text x="658.00" y="513.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="8.9" font-weight="600" fill="#5040D4" text-anchor="start">Sharp variance range across all unrestricted mean-opt plans: [0.518461, 0.549720]</text>
+  <line x1="44.00" y1="552.00" x2="1156.00" y2="552.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="572.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">FIG. 08</text>
+  <text x="44.00" y="591.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">Exact hard-budget frontier establishing Cap 31 as minimum feasible budget and Cap 35 as minimum budget preserving the exact 29.69080076 expectation.</text>
+  <text x="44.00" y="608.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Verified via prompt_replay.verify_hard_cap() and verify_tail_bounds(); figures/data/verified_metrics.json.</text>
+</svg>

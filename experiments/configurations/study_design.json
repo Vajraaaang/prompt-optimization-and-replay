@@ -1,0 +1,88 @@
+{
+  "study_id": "isolated-replay-1",
+  "status": "stopped_under_masking",
+  "outcomes_opened": false,
+  "contract": {
+    "num_prompt_labels": 20,
+    "horizon_turns": 10,
+    "max_label_probability": 0.1,
+    "candidate_certificate": "hard_cap_35.json",
+    "candidate_certificate_sha256": "4fa77ba53d0eb1e3509933f326a35f38f849637d9b8d8fd702e8cf272f222357",
+    "expected_prepaid_responses": "742270019/25000000",
+    "hard_cap": 35
+  },
+  "decoding_target": {
+    "dtype": "bfloat16",
+    "tf32_enabled": false,
+    "temperature": 0.8,
+    "top_k": 20,
+    "top_p": 0.85,
+    "seed_bits": 128,
+    "prng": "PCG64DXSM",
+    "reference_depth": 10
+  },
+  "panels": [
+    {
+      "panel_index": 1,
+      "codes": ["C1", "R1"],
+      "role": "primary",
+      "model_id": "Qwen/Qwen3-4B",
+      "model_license": "apache-2.0",
+      "dataset_id": "allenai/ai2_arc",
+      "dataset_split": "ARC-Challenge/test",
+      "dataset_license": "cc-by-sa-4.0",
+      "eligible_pool": 1086,
+      "planned_n_per_phase": 480,
+      "token_caps": {"prefix": 160, "tail": 112, "output": 64},
+      "collected_n": {"C1": 480, "R1": 0}
+    },
+    {
+      "panel_index": 2,
+      "codes": ["C2", "R2"],
+      "role": "primary",
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "model_license": "apache-2.0",
+      "dataset_id": "tau/commonsense_qa",
+      "dataset_split": "test",
+      "dataset_license": "mit",
+      "eligible_pool": 1118,
+      "planned_n_per_phase": 256,
+      "token_caps": {"prefix": 176, "tail": 64, "output": 64},
+      "collected_n": {"C2": 128, "R2": 0}
+    },
+    {
+      "panel_index": 3,
+      "codes": ["C3", "R3"],
+      "role": "primary",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "model_license": "apache-2.0",
+      "dataset_id": "openai/gsm8k",
+      "dataset_split": "main/test",
+      "dataset_license": "mit",
+      "eligible_pool": 1272,
+      "planned_n_per_phase": 192,
+      "token_caps": {"prefix": 192, "tail": 160, "output": 128},
+      "collected_n": {"C3": 0, "R3": 0}
+    },
+    {
+      "panel_index": 4,
+      "codes": ["C4", "R4"],
+      "role": "paired_transfer_sensitivity",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "model_license": "apache-2.0",
+      "dataset_id": "allenai/ai2_arc",
+      "dataset_split": "ARC-Challenge/test (first 128 of Panel 1)",
+      "dataset_license": "cc-by-sa-4.0",
+      "eligible_pool": 1086,
+      "planned_n_per_phase": 128,
+      "token_caps": {"prefix": 192, "tail": 112, "output": 64},
+      "collected_n": {"C4": 0, "R4": 0}
+    }
+  ],
+  "error_budget": {
+    "primary_conjunction_alpha": "23/500",
+    "secondary_unrestricted_ratio_alpha": "1/500",
+    "secondary_oracle_bplus_alpha": "1/500",
+    "total_fwer": "1/20"
+  }
+}

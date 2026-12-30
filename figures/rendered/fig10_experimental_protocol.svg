@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="Figure 10 — Frozen Experimental Protocol and Verified Collection Status">
+  <title>Figure 10 — Frozen Experimental Protocol and Verified Collection Status</title>
+  <desc>Illustrates separation of development, confirmation, replication, and transfer panels with exact C1/C2 operational collection status under masking.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="639" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <text x="44.00" y="48.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21.0" font-weight="700" fill="#111116" text-anchor="start" letter-spacing="-0.30">Frozen Experimental Protocol &amp; Verified Collection Status</text>
+  <text x="44.00" y="70.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#484858" text-anchor="start">Study isolated-replay-1: operational collection progress only; protected scientific outcomes remain masked and unopened</text>
+  <rect x="666.11" y="30.00" width="142.08" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="737.15" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Campaign Stopped</text>
+  <rect x="808.19" y="30.00" width="106.43" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="861.41" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">C1 Complete</text>
+  <rect x="914.62" y="30.00" width="106.43" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="967.84" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">C2 Midpoint</text>
+  <rect x="1021.05" y="30.00" width="134.95" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="1088.52" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Outcomes Masked</text>
+  <line x1="44.00" y1="84.00" x2="1156.00" y2="84.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="102.00" width="264.00" height="92.00" fill="#F7F7FB" stroke="#484858" stroke-width="1.20"/>
+  <text x="58.00" y="123.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">1. DEVELOPMENT</text>
+  <text x="58.00" y="143.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Separate training pilots</text>
+  <text x="58.00" y="159.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">(ARC, CSQA, GSM8K)</text>
+  <text x="58.00" y="175.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Power &amp; protocol design</text>
+  <line x1="310.00" y1="148.00" x2="324.00" y2="148.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="326.00" y="102.00" width="264.00" height="92.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.20"/>
+  <text x="340.00" y="123.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#7666F5" text-anchor="start">2. FROZEN LOCKS</text>
+  <text x="340.00" y="143.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">design_lock.json before test</text>
+  <text x="340.00" y="159.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">inputs_lock.json before GPU</text>
+  <text x="340.00" y="175.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Disjoint C &amp; R halves</text>
+  <line x1="592.00" y1="148.00" x2="606.00" y2="148.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="608.00" y="102.00" width="264.00" height="92.00" fill="#F7E7FA" stroke="#C256D4" stroke-width="1.20"/>
+  <text x="622.00" y="123.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#C256D4" text-anchor="start">3. MASKED COLLECTION</text>
+  <text x="622.00" y="143.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Stopped by owner:</text>
+  <text x="622.00" y="159.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">C1 480/480 · C2 128/256</text>
+  <text x="622.00" y="175.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">C3, R1-R3, C4, R4 unrun</text>
+  <line x1="874.00" y1="148.00" x2="888.00" y2="148.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="890.00" y="102.00" width="264.00" height="92.00" fill="#FDEBE7" stroke="#E34D2B" stroke-width="1.20"/>
+  <text x="904.00" y="123.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#E34D2B" text-anchor="start">4. SEALED ANALYSIS</text>
+  <text x="904.00" y="143.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="700" fill="#111116" text-anchor="start">NOT EXECUTED</text>
+  <text x="904.00" y="159.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Protected outcomes masked</text>
+  <text x="904.00" y="175.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Zero confirmatory claims</text>
+  <rect x="44.00" y="212.00" width="1112.00" height="314.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="62.00" y="236.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#111116" text-anchor="start">PANEL-BY-PANEL OPERATIONAL COLLECTION STATUS (EACH SQUARE = 16 QUESTIONS · OUTCOMES MASKED)</text>
+  <text x="62.00" y="260.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#727284" text-anchor="start">PANEL</text>
+  <text x="126.00" y="260.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#727284" text-anchor="start">TASK &amp; MODEL</text>
+  <text x="354.00" y="260.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#727284" text-anchor="start">ROLE</text>
+  <text x="466.00" y="260.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#727284" text-anchor="start">COLLECTED BLOCKS (1 SQ = 16 ITEMS)</text>
+  <text x="884.00" y="260.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="9.8" font-weight="700" fill="#727284" text-anchor="start">OPERATIONAL STATUS</text>
+  <line x1="60.00" y1="268.00" x2="1140.00" y2="268.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <rect x="60.00" y="274.00" width="1080.00" height="24.00" fill="#E7E4FD" opacity="0.650"/>
+  <text x="62.00" y="290.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">C1</text>
+  <text x="126.00" y="290.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">ARC-Challenge · Qwen3-4B</text>
+  <text x="354.00" y="290.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Primary</text>
+  <rect x="466.00" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="479.40" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="492.80" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="506.20" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="519.60" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="533.00" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="546.40" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="559.80" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="573.20" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="586.60" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="600.00" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="613.40" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="626.80" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="640.20" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="653.60" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="667.00" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="680.40" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="693.80" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="707.20" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="720.60" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="734.00" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="747.40" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="760.80" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="774.20" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="787.60" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="801.00" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="814.40" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="827.80" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="841.20" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <rect x="854.60" y="280.00" width="10.80" height="10.80" fill="#7666F5" stroke="#7666F5" stroke-width="0.80"/>
+  <text x="884.00" y="290.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="700" fill="#5040D4" text-anchor="start">480/480  Complete (Masked)</text>
+  <rect x="60.00" y="302.00" width="1080.00" height="24.00" fill="#EEEDF3" opacity="0.650"/>
+  <text x="62.00" y="318.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">C2</text>
+  <text x="126.00" y="318.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#111116" text-anchor="start">CommonsenseQA · SmolLM2-1.7B</text>
+  <text x="354.00" y="318.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Primary</text>
+  <rect x="466.00" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="479.40" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="492.80" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="506.20" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="519.60" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="533.00" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="546.40" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="559.80" y="308.00" width="10.80" height="10.80" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="0.90"/>
+  <rect x="573.20" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="586.60" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="600.00" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="613.40" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="626.80" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="640.20" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="653.60" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="667.00" y="308.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="318.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="700" fill="#C256D4" text-anchor="start">128/256  Midpoint Verified (Masked)</text>
+  <text x="62.00" y="346.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">C3</text>
+  <text x="126.00" y="346.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">GSM8K · Qwen2.5-1.5B</text>
+  <text x="354.00" y="346.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Primary</text>
+  <rect x="466.00" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="479.40" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="492.80" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="506.20" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="519.60" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="533.00" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="546.40" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="559.80" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="573.20" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="586.60" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="600.00" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="613.40" y="336.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="346.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="500" fill="#727284" text-anchor="start">  0/192  Not Collected</text>
+  <text x="62.00" y="374.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">R1</text>
+  <text x="126.00" y="374.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">ARC-Challenge · Qwen3-4B</text>
+  <text x="354.00" y="374.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Primary</text>
+  <rect x="466.00" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="479.40" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="492.80" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="506.20" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="519.60" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="533.00" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="546.40" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="559.80" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="573.20" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="586.60" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="600.00" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="613.40" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="626.80" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="640.20" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="653.60" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="667.00" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="680.40" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="693.80" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="707.20" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="720.60" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="734.00" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="747.40" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="760.80" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="774.20" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="787.60" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="801.00" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="814.40" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="827.80" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="841.20" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="854.60" y="364.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="374.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="500" fill="#727284" text-anchor="start">  0/480  Not Collected</text>
+  <text x="62.00" y="402.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">R2</text>
+  <text x="126.00" y="402.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">CommonsenseQA · SmolLM2-1.7B</text>
+  <text x="354.00" y="402.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Primary</text>
+  <rect x="466.00" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="479.40" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="492.80" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="506.20" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="519.60" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="533.00" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="546.40" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="559.80" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="573.20" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="586.60" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="600.00" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="613.40" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="626.80" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="640.20" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="653.60" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="667.00" y="392.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="402.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="500" fill="#727284" text-anchor="start">  0/256  Not Collected</text>
+  <text x="62.00" y="430.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">R3</text>
+  <text x="126.00" y="430.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">GSM8K · Qwen2.5-1.5B</text>
+  <text x="354.00" y="430.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Primary</text>
+  <rect x="466.00" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="479.40" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="492.80" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="506.20" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="519.60" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="533.00" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="546.40" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="559.80" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="573.20" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="586.60" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="600.00" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="613.40" y="420.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="430.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="500" fill="#727284" text-anchor="start">  0/192  Not Collected</text>
+  <text x="62.00" y="458.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">C4</text>
+  <text x="126.00" y="458.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">ARC-Challenge (prefix) · Qwen2.5-1.5B</text>
+  <text x="354.00" y="458.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Paired Transfer</text>
+  <rect x="466.00" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="479.40" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="492.80" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="506.20" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="519.60" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="533.00" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="546.40" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="559.80" y="448.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="458.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="500" fill="#727284" text-anchor="start">  0/128  Not Collected</text>
+  <text x="62.00" y="486.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="700" fill="#111116" text-anchor="start">R4</text>
+  <text x="126.00" y="486.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#484858" text-anchor="start">ARC-Challenge (prefix) · Qwen2.5-1.5B</text>
+  <text x="354.00" y="486.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="400" fill="#727284" text-anchor="start">Paired Transfer</text>
+  <rect x="466.00" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="479.40" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="492.80" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="506.20" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="519.60" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="533.00" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="546.40" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <rect x="559.80" y="476.00" width="10.80" height="10.80" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="0.80"/>
+  <text x="884.00" y="486.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.3" font-weight="500" fill="#727284" text-anchor="start">  0/128  Not Collected</text>
+  <rect x="60.00" y="504.00" width="1080.00" height="16.00" fill="none"/>
+  <rect x="62.00" y="506.00" width="10.00" height="10.00" fill="#7666F5" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="79.00" y="514.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Complete &amp; masked (C1: 480/480)</text>
+  <rect x="298.50" y="506.00" width="10.00" height="10.00" fill="url(#hatch-indigo)" stroke="#7666F5" stroke-width="1.00"/>
+  <text x="315.50" y="514.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Verified midpoint &amp; masked (C2: 128/256)</text>
+  <rect x="593.50" y="506.00" width="10.00" height="10.00" fill="#FFFFFF" stroke="#5B5B6B" stroke-width="1.00"/>
+  <text x="610.50" y="514.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#484858" text-anchor="start">Not collected (1,504 planned items remaining)</text>
+  <line x1="44.00" y1="556.00" x2="1156.00" y2="556.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="576.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">FIG. 10</text>
+  <text x="44.00" y="595.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">Prospective protocol architecture and verified operational collection status: 608 of 2,112 planned items collected under masking before campaign stop.</text>
+  <text x="44.00" y="612.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Authorized operational metadata (protocols/study_design.json, RESEARCH_STATE.md). Collection progress implies zero empirical performance claims.</text>
+</svg>

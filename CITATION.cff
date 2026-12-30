@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code, rational certificates, or technical report, please cite it as below."
+title: "Prompt Optimization Under Limited Model Access: Adaptive Evaluation, Exact Stochastic Replay, and the Economics of Language Model Inference"
+type: software
+version: "0.1.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/Vajraaaang/prompt-optimization-and-replay"
+url: "https://github.com/Vajraaaang/prompt-optimization-and-replay"
+abstract: >-
+  Investigating adaptive prompt evaluation under finite inference budgets, with
+  exact mathematical lower bounds, integer-certified causal transport algorithms,
+  and hard-budget frontiers for exact stochastic replay of language model
+  responses over 20 prompt labels and up to 10 adaptive turns.
+keywords:
+  - prompt optimization
+  - language model evaluation
+  - exact stochastic replay
+  - causal optimal transport
+  - finite response inventory
+  - adaptive experimental design
+authors:
+  - family-names: Padisetti
+    given-names: Vajraang
+references:
+  - type: conference-paper
+    title: "Optimization before Evaluation: Evaluation with Unoptimized Prompts Can be Misleading"
+    authors:
+      - family-names: Sadjoli
+        given-names: Nicholas
+      - family-names: Siefken
+        given-names: Tim
+      - family-names: Ghosh
+        given-names: Atin
+      - family-names: Mai
+        given-names: Yifan
+      - family-names: Dahlmeier
+        given-names: Daniel
+    collection-title: "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 6: Industry Track)"
+    year: 2025
+    start: 619
+    end: 638
+    doi: "10.18653/v1/2025.acl-industry.44"
+    identifiers:
+      - type: other
+        value: "arXiv:2604.27637"

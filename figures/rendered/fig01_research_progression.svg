@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Figure 1 — Conceptual Progression from Static Prompt Evaluation to Exact Adaptive Replay">
+  <title>Figure 1 — Conceptual Progression from Static Prompt Evaluation to Exact Adaptive Replay</title>
+  <desc>Seven-stage research progression linking Sadjoli et al. (2025) to prepaid exact adaptive replay.</desc>
+  <defs>
+  <pattern id="hatch-indigo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7F7FB"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#7666F5" stroke-width="1.6"/>
+  </pattern>
+  <pattern id="hatch-vermilion" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#FDEBE7"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#E34D2B" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-orchid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#F7E7FA"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#C256D4" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="#EEEDF3"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#111116" stroke-width="1.2"/>
+  </pattern>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#111116"/>
+  </marker>
+  <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7666F5"/>
+  </marker>
+  <marker id="arrow-vermilion" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E34D2B"/>
+  </marker>
+</defs>
+  <rect x="0.5" y="0.5" width="1199" height="539" fill="#EEEDF3" stroke="#C4C4D2" stroke-width="1"/>
+  <text x="44.00" y="48.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21.0" font-weight="700" fill="#111116" text-anchor="start" letter-spacing="-0.30">From Static Prompt Evaluation to Exact Adaptive Replay</text>
+  <text x="44.00" y="70.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#484858" text-anchor="start">Conceptual progression linking prompt optimization sensitivity to finite-budget causal replay</text>
+  <rect x="722.63" y="30.00" width="142.08" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="793.67" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Prior Motivation</text>
+  <rect x="864.71" y="30.00" width="113.56" height="28.00" fill="#111116" stroke="#111116" stroke-width="1.00"/>
+  <text x="921.49" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Core Problem</text>
+  <rect x="978.27" y="30.00" width="177.73" height="28.00" fill="#EEEDF3" stroke="#111116" stroke-width="1.00"/>
+  <text x="1067.13" y="48.20" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111116" text-anchor="middle">Mathematical Solution</text>
+  <line x1="44.00" y1="84.00" x2="1156.00" y2="84.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <rect x="44.00" y="108.00" width="302.00" height="24.00" fill="#FDEBE7" stroke="#E34D2B" stroke-width="0.90"/>
+  <text x="195.00" y="124.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#E34D2B" text-anchor="middle">MOTIVATED BY SADJOLI ET AL. (ACL 2025)</text>
+  <rect x="362.00" y="108.00" width="466.00" height="24.00" fill="#F7F7FB" stroke="#484858" stroke-width="0.90"/>
+  <text x="595.00" y="124.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#484858" text-anchor="middle">SYSTEMS &amp; STATISTICAL CONSTRAINTS</text>
+  <rect x="844.00" y="108.00" width="312.00" height="24.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="0.90"/>
+  <text x="1000.00" y="124.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#5040D4" text-anchor="middle">INDEPENDENT MATHEMATICAL CONTRIBUTION</text>
+  <rect x="44.00" y="152.00" width="144.00" height="186.00" fill="#FDEBE7" stroke="#E34D2B" stroke-width="1.30"/>
+  <rect x="44.00" y="152.00" width="144.00" height="28.00" fill="#E34D2B"/>
+  <text x="54.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 01</text>
+  <text x="56.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Static Prompt</text>
+  <text x="56.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Evaluation</text>
+  <line x1="56.00" y1="256.00" x2="176.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="56.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Single template across</text>
+  <text x="56.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">models distorts ranks</text>
+  <line x1="190.00" y1="245.00" x2="202.00" y2="245.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="205.00" y="152.00" width="144.00" height="186.00" fill="#FDEBE7" stroke="#E34D2B" stroke-width="1.30"/>
+  <rect x="205.00" y="152.00" width="144.00" height="28.00" fill="#E34D2B"/>
+  <text x="215.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 02</text>
+  <text x="217.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Prompt</text>
+  <text x="217.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Optimization</text>
+  <line x1="217.00" y1="256.00" x2="337.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="217.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Per-model PO alters</text>
+  <text x="217.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">leaderboards (τ=0.23)</text>
+  <line x1="351.00" y1="245.00" x2="363.00" y2="245.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="366.00" y="152.00" width="144.00" height="186.00" fill="#F7F7FB" stroke="#484858" stroke-width="1.30"/>
+  <rect x="366.00" y="152.00" width="144.00" height="28.00" fill="#484858"/>
+  <text x="376.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 03</text>
+  <text x="378.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Finite Eval</text>
+  <text x="378.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Budgets</text>
+  <line x1="378.00" y1="256.00" x2="498.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="378.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Autoregressive decode</text>
+  <text x="378.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">caps candidate sweeps</text>
+  <line x1="512.00" y1="245.00" x2="524.00" y2="245.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="527.00" y="152.00" width="144.00" height="186.00" fill="#F7F7FB" stroke="#484858" stroke-width="1.30"/>
+  <rect x="527.00" y="152.00" width="144.00" height="28.00" fill="#484858"/>
+  <text x="537.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 04</text>
+  <text x="539.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Adaptive</text>
+  <text x="539.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Decisions</text>
+  <line x1="539.00" y1="256.00" x2="659.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="539.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Next prompt policy</text>
+  <text x="539.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">depends on replies</text>
+  <line x1="673.00" y1="245.00" x2="685.00" y2="245.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="688.00" y="152.00" width="144.00" height="186.00" fill="#F7F7FB" stroke="#111116" stroke-width="1.30"/>
+  <rect x="688.00" y="152.00" width="144.00" height="28.00" fill="#111116"/>
+  <text x="698.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 05</text>
+  <text x="700.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Restricted</text>
+  <text x="700.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Model Access</text>
+  <line x1="700.00" y1="256.00" x2="820.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="700.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Temporary API/GPU</text>
+  <text x="700.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">windows close</text>
+  <line x1="834.00" y1="245.00" x2="846.00" y2="245.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="849.00" y="152.00" width="144.00" height="186.00" fill="#E7E4FD" stroke="#7666F5" stroke-width="1.30"/>
+  <rect x="849.00" y="152.00" width="144.00" height="28.00" fill="#7666F5"/>
+  <text x="859.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 06</text>
+  <text x="861.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Precomputed</text>
+  <text x="861.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Responses</text>
+  <line x1="861.00" y1="256.00" x2="981.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="861.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Randomized private</text>
+  <text x="861.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">supply acquired once</text>
+  <line x1="995.00" y1="245.00" x2="1007.00" y2="245.00" stroke="#111116" stroke-width="1.40" marker-end="url(#arrow-ink)"/>
+  <rect x="1010.00" y="152.00" width="144.00" height="186.00" fill="#E7E4FD" stroke="#5040D4" stroke-width="1.30"/>
+  <rect x="1010.00" y="152.00" width="144.00" height="28.00" fill="#5040D4"/>
+  <text x="1020.00" y="170.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.0" font-weight="700" fill="#FFFFFF" text-anchor="start">STAGE 07</text>
+  <text x="1022.00" y="208.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Exact Adaptive</text>
+  <text x="1022.00" y="227.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111116" text-anchor="start">Replay</text>
+  <line x1="1022.00" y1="256.00" x2="1142.00" y2="256.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="1022.00" y="280.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Causal reader matches</text>
+  <text x="1022.00" y="297.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">live transcript law</text>
+  <rect x="44.00" y="362.00" width="1112.00" height="74.00" fill="#F7F7FB" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="60.00" y="387.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5040D4" text-anchor="start">STOCHASTICITY</text>
+  <text x="60.00" y="406.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Y ~ Pₘ(· | x, p) requires fresh</text>
+  <text x="60.00" y="421.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">independent draws per slot</text>
+  <line x1="322.00" y1="374.00" x2="322.00" y2="424.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="338.00" y="387.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5040D4" text-anchor="start">CAUSALITY</text>
+  <text x="338.00" y="406.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">qₜ(· | Hₜ₋₁) adapts to raw text;</text>
+  <text x="338.00" y="421.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">future requests unknown at purchase</text>
+  <line x1="600.00" y1="374.00" x2="600.00" y2="424.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="616.00" y="387.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5040D4" text-anchor="start">HARD ACCESS CUTOFF</text>
+  <text x="616.00" y="406.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Zero live calls, logits, or cross-label</text>
+  <text x="616.00" y="421.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">synthesis after window closes</text>
+  <line x1="878.00" y1="374.00" x2="878.00" y2="424.00" stroke="#C4C4D2" stroke-width="0.90"/>
+  <text x="894.00" y="387.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="700" fill="#5040D4" text-anchor="start">DIST. EXACTNESS</text>
+  <text x="894.00" y="406.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">Law(T_replay(A)) = Law(T_live(A))</text>
+  <text x="894.00" y="421.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11.0" font-weight="400" fill="#484858" text-anchor="start">for every admissible adaptive A</text>
+  <line x1="44.00" y1="458.00" x2="1156.00" y2="458.00" stroke="#C4C4D2" stroke-width="1.00"/>
+  <text x="44.00" y="478.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="600" fill="#727284" text-anchor="start" letter-spacing="0.60">FIG. 01</text>
+  <text x="44.00" y="497.00" font-family="'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.0" font-weight="500" fill="#111116" text-anchor="start">Conceptual research lineage separating prior prompt-optimization motivation (Stages 01-02) from exact prepaid adaptive replay (Stages 06-07).</text>
+  <text x="44.00" y="514.00" font-family="'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace" font-size="10.5" font-weight="400" fill="#484858" text-anchor="start">Source: Conceptual progression; Sadjoli et al. (ACL 2025, arXiv:2604.27637) motivated Stages 01-02 and did not develop Stages 06-07.</text>
+</svg>

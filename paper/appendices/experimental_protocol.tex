@@ -1,0 +1,14 @@
+\section{Prospective Experimental Protocol and Statistical Plan (\texttt{isolated-replay-1})}
+\label{app:protocol}
+
+\subsection{Panels and Prompt Catalog}
+Each panel evaluates $Q = 20$ fixed prompt labels formed by all ordered pairs of $2$ demonstrations chosen from $5$ fixed training examples, under pinned BF16 static computation, TF32 disabled, temperature $0.8$, top-$k=20$, top-$p=0.85$, and 128-bit PCG64DXSM seeds:
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Panel 1 (C1/R1, Primary):} \texttt{Qwen/Qwen3-4B} on AI2 ARC-Challenge test ($n = 480$/phase from $1{,}086$ eligible; output cap $64$). \emph{Operational status: C1 complete ($480/480$, masked); R1 not collected.}
+  \item \textbf{Panel 2 (C2/R2, Primary):} \texttt{HuggingFaceTB/SmolLM2-1.7B-Instruct} on CommonsenseQA test ($n = 256$/phase from $1{,}118$ eligible; output cap $64$, unlabeled). \emph{Operational status: C2 midpoint verified ($128/256$, masked); R2 not collected.}
+  \item \textbf{Panel 3 (C3/R3, Primary):} \texttt{Qwen/Qwen2.5-1.5B-Instruct} on GSM8K main test ($n = 192$/phase from $1{,}272$ eligible; output cap $128$). \emph{Operational status: C3/R3 not collected.}
+  \item \textbf{Panel 4 (C4/R4, Paired Transfer):} \texttt{Qwen/Qwen2.5-1.5B-Instruct} on first $128$ ARC items of C1/R1. \emph{Operational status: C4/R4 not collected.}
+\end{itemize}
+
+\subsection{Finite-Sample Without-Replacement E-Value Inference}
+Questions are the independent sampling units, partitioned into strictly disjoint confirmation and replication halves by OS-entropy Fisher--Yates permutation after label-blind deduplication and quarantine filtering. For item $i$, linear candidate cost $a_i = A(\hat{\mu}_i)$ is unbiased whereas concave comparator floor $b_i = B(\hat{\mu}_i)$ satisfies $\mathbb{E}[b_i \mid i] \le B(\mu_i)$ by Jensen's inequality. For margin $d$ and deterministic box-corner bound $L_d$, the betting product $E(d) = \prod_{i \in \mathcal{S}} (1 + 0.55((1-d)b_i - a_i)/L_d)$ satisfies $\mathbb{E}[E(d)] \le 1$ under $H_0(d): \theta \le d$ via Maclaurin's inequality for simple random sampling without replacement. Total familywise error $\alpha = 0.05$ is allocated as $\alpha_1 = 23/500 = 0.046$ for the six-panel primary conjunction (fixed-family saving $> 5\%$ and decoded-text diversity witness $> 10\%$) and $\alpha_2 = \alpha_3 = 1/500 = 0.002$ for two ordered secondary gates. Because the study halted before sealing, none of these tests has been run on protected outcomes.
